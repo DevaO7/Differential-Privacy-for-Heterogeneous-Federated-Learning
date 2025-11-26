@@ -1,0 +1,24 @@
+Dataset: Logistic, Algorithm: FedAvg, Model: mclr, Similarity: (0.0, 0.0), Noise: False, DP: Gaussian, sigma_g: 60.0, K: 5, sr: 0.2, ur: 0.21
+Hyp: 0.005, Accuracy: 0.1473
+Hyp: 0.01, Accuracy: 0.1604
+Hyp: 0.02, Accuracy: 0.1756
+Hyp: 0.08, Accuracy: 0.2177
+Hyp: 0.16, Accuracy: 0.2160
+Hyp: 0.64, Accuracy: 0.2351
+Hyp: 1.28, Accuracy: 0.2391
+Hyp: 2.56, Accuracy: 0.2345
+Hyp: 5.12, Accuracy: 0.2194
+Best Hyp: 1.28, Best Accuracy: 0.2391
+Dataset: Logistic, Algorithm: FedAvg, Model: mclr, Similarity: (0.0, 0.0), Noise: False, DP: Gaussian, sigma_g: 60.0, K: 5, sr: 0.2, ur: 0.21
+Hyp: 0.005, Accuracy: 0.1473
+Hyp: 0.01, Accuracy: 0.1604
+Hyp: 0.02, Accuracy: 0.1757
+Hyp: 0.08, Accuracy: 0.2177
+Hyp: 0.16, Accuracy: 0.2160
+Hyp: 0.32, Accuracy: 0.2275
+Hyp: 0.64, Accuracy: 0.2351
+Hyp: 1.28, Accuracy: 0.2391
+Hyp: 2.56, Accuracy: 0.2344
+Hyp: 5.12, Accuracy: 0.2193
+Hyp: 10.24, Accuracy: 0.2024
+Best Hyp: 1.28, Best Accuracy: 0.2391

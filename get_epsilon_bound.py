@@ -8,8 +8,8 @@ import math
 # M: nb of users
 # R: nb of data points used for training
 
-T = 100
-K = 50
+T = 1e7
+K = 5
 M = 100
 R = int(0.8 * 5000)
 
@@ -20,7 +20,7 @@ R = int(0.8 * 5000)
 # s: data subsampling ratio
 
 delta = 1 / (M * R)
-l = 0.2
+l = 0.3
 s = 0.2
 
 # sigma_gaussian: standard deviation of Gaussian noise used in the algorithm
@@ -110,6 +110,8 @@ def epsilon_dp_bound_for_int_alpha(alpha: int):
 
     Returns an upper DP epsilon bound after T composed l-susampled [K composed s-subsampled Gaussian mechanisms].
     """
+    print(epsilon_rdp_bound_for_int_alpha(alpha))
+
     return epsilon_rdp_bound_for_int_alpha(alpha) + np.log(1 / delta) / (alpha - 1)
 
 

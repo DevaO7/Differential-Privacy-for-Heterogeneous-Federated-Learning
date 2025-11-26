@@ -18,7 +18,7 @@ from utils.autograd_hacks import *
 
 class UserAVG(User):
     def __init__(self, numeric_id, train_data, test_data, model, sample_ratio, learning_rate, L, local_updates,
-                 dp, times, use_cuda):
+                 dp, times, use_cuda, validation_set=False):
         super().__init__(numeric_id, train_data, test_data, model[0], sample_ratio, learning_rate, L,
                          local_updates, dp, times, use_cuda)
 
@@ -32,6 +32,7 @@ class UserAVG(User):
         param_groups = [{'params': p, 'lr': self.learning_rate} for p in self.model.parameters()]
         self.optimizer = FedAvgOptimizer(param_groups, lr=self.learning_rate, weight_decay=L)
         self.csi = None
+        self.validation_set = validation_set
 
     def set_grads(self, new_grads):
         if isinstance(new_grads, nn.Parameter):
@@ -47,13 +48,18 @@ class UserAVG(User):
             self.model.train()
 
             # new batch (data sampling on every local epoch)
-            np.random.seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
-            torch.manual_seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
+            if self.validation_set: 
+                np.random.seed(500 * (1) * (glob_iter + 1) + epoch + 1)
+                torch.manual_seed(500 * (1) * (glob_iter + 1) + epoch + 1)
+            else:
+                np.random.seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
+                torch.manual_seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
             train_idx = np.arange(self.train_samples)
             train_sampler = SubsetRandomSampler(train_idx)
             self.trainloader = DataLoader(self.train_data, self.batch_size, sampler=train_sampler)
 
             X, y = list(self.trainloader)[0]
+
 
             if self.use_cuda:
                 X, y = X.cuda(), y.cuda()
@@ -82,8 +88,12 @@ class UserAVG(User):
             self.model.train()
 
             # new batch (data sampling on every local epoch)
-            np.random.seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
-            torch.manual_seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
+            if self.validation_set: 
+                np.random.seed(500 * (1) * (glob_iter + 1) + epoch + 1)
+                torch.manual_seed(500 * (1) * (glob_iter + 1) + epoch + 1)
+            else:
+                np.random.seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
+                torch.manual_seed(500 * (self.times + 1) * (glob_iter + 1) + epoch + 1)
             train_idx = np.arange(self.train_samples)
             train_sampler = SubsetRandomSampler(train_idx)
             self.trainloader = DataLoader(self.train_data, self.batch_size, sampler=train_sampler)

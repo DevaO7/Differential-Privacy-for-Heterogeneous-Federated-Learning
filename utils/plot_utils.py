@@ -28,38 +28,69 @@ def read_from_results(file_name):
 
 
 def get_all_training_data_value(num_glob_iters, algorithm, dataset, times, similarity, noise, number, dp,
-                                sigma_gaussian, local_updates, sample_ratio, user_ratio, model_name):
-    """Gets the results calculated during training, testing or CV phases."""
-    train_acc = np.zeros((times, num_glob_iters))
-    train_loss = np.zeros((times, num_glob_iters))
-    glob_acc = np.zeros((times, num_glob_iters))
-    test_loss = np.zeros((times, num_glob_iters))
-    train_diss = np.zeros((times, num_glob_iters))
+                                sigma_gaussian, local_updates, sample_ratio, user_ratio, model_name, nb_users, nb_samples, local_learning_rate, k_fold=None, validation_set=False):
 
-    file_name = "./results/" + model_name + "/" + dataset + "_" + number + '_' + algorithm
-    file_name += "_" + str(similarity) + "s"
-    file_name += "_" + str(local_updates) + "K"
-    file_name += "_" + str(sample_ratio) + "sr"
-    file_name += "_" + str(user_ratio) + "ur"
-    if dp != "None":
-        file_name += "_" + str(sigma_gaussian) + dp
-    if noise:
-        file_name += '_noisy'
 
-    for i in range(times):
-        f = file_name + "_" + str(i) + ".h5"
-        train_acc[i, :], train_loss[i, :], glob_acc[i, :], test_loss[i, :], train_diss[i, :] = np.array(
+
+
+    if validation_set is False: 
+        train_acc = np.zeros((times, num_glob_iters))
+        train_loss = np.zeros((times, num_glob_iters))
+        glob_acc = np.zeros((times, num_glob_iters))
+        test_loss = np.zeros((times, num_glob_iters))
+        train_diss = np.zeros((times, num_glob_iters))
+        if k_fold is None:
+            """Gets the results calculated during training, testing or CV phases."""
+            file_name = "./results/" + model_name + "/" + dataset + "_" + number + '_' + algorithm
+            file_name += "_" + str(similarity) + "s"
+            file_name += "_" + str(local_updates) + "K"
+            file_name += "_" + str(sample_ratio) + "sr"
+            file_name += "_" + str(user_ratio) + "ur"
+            if dp != "None":
+                file_name += "_" + str(sigma_gaussian) + dp
+            if noise:
+                file_name += '_noisy'
+
+            for i in range(times):
+                f = file_name + "_" + str(i) + ".h5"
+                if os.path.exists(Path(f)):
+                    train_acc[i, :], train_loss[i, :], glob_acc[i, :], test_loss[i, :], train_diss[i, :] = np.array(
+                    read_from_results(f))[:, :num_glob_iters]   
+        else:
+            # Folder Directory
+            setting = f'{model_name}_{num_glob_iters}T_{local_updates}K_{sample_ratio}sr_{sigma_gaussian}{dp}_{nb_users}nbusers_{nb_samples}nbsamples'
+            folder_path = os.path.join("./final_tuning_results",  algorithm, dataset, setting, f'{similarity}', f'{user_ratio}' + 'ur', f"{local_learning_rate}lr", f"{k_fold}-fold")
+            # Iterate through it and get values
+            for i in range(times):
+                f = os.path.join(folder_path, f'results_{i}.h5')
+                if os.path.exists(Path(f)):
+                    train_acc[i, :], train_loss[i, :], glob_acc[i, :], test_loss[i, :], train_diss[i, :] = np.array(
+                    read_from_results(f))[:, :num_glob_iters]
+    else:
+        train_acc = np.zeros((1, num_glob_iters))
+        train_loss = np.zeros((1, num_glob_iters))
+        glob_acc = np.zeros((1, num_glob_iters))
+        test_loss = np.zeros((1, num_glob_iters))
+        train_diss = np.zeros((1, num_glob_iters))
+        # Folder Directory
+        setting = f'{model_name}_{num_glob_iters}T_{local_updates}K_{sample_ratio}sr_{sigma_gaussian}{dp}_{nb_users}nbusers_{nb_samples}nbsamples'
+        folder_path = os.path.join("./final_tuning_results",  algorithm, dataset, setting, f'{similarity}', f'{user_ratio}' + 'ur', f"{local_learning_rate}lr")
+        # Iterate through it and get values
+        f = os.path.join(folder_path, f'results.h5')
+        train_acc[0, :], train_loss[0, :], glob_acc[0, :], test_loss[0, :], train_diss[0, :] = np.array(
             read_from_results(f))[:, :num_glob_iters]
+
     return glob_acc, train_acc, train_loss, test_loss, train_diss
 
 
 def average_data(num_glob_iters, algorithm, dataset, times, similarity, noise, number, dp, sigma_gaussian,
                  local_updates, sample_ratio, user_ratio, model_name, cross_validation=False, k_fold=None, nb_fold=None,
-                 local_learning_rate=None):
+                 local_learning_rate=None, nb_users=None, nb_samples=None, validation_set=False):
     """Calculates and stores the average metrics from the various runs (training and CV)."""
     glob_acc, train_acc, train_loss, test_loss, train_diss = get_all_training_data_value(
         num_glob_iters, algorithm, dataset, times,
-        similarity, noise, number, dp, sigma_gaussian, local_updates, sample_ratio, user_ratio, model_name)
+        similarity, noise, number, dp, sigma_gaussian, local_updates, sample_ratio, user_ratio, model_name, nb_users, nb_samples, local_learning_rate, k_fold, validation_set)
+    
 
     glob_acc_data = np.average(glob_acc, axis=0)
     train_acc_data = np.average(train_acc, axis=0)
@@ -67,56 +98,140 @@ def average_data(num_glob_iters, algorithm, dataset, times, similarity, noise, n
     test_loss_data = np.average(test_loss, axis=0)
     train_diss_data = np.average(train_diss, axis=0)
 
-    max_accuracy = []
-    for i in range(times):
-        max_accuracy.append(glob_acc[i].max())
-    print("Std Max Accuracy:", np.std(max_accuracy))
-    mean_test_accuracy = np.mean(max_accuracy)
-    print("Mean Max Accuracy:", np.mean(mean_test_accuracy))
 
-    if cross_validation:
-        assert local_learning_rate is not None and k_fold is not None, "Error on cross validation parameter"
-        file_name = "./results_tuning/" + model_name + "/" + dataset + '_' + algorithm
-        file_name += "_" + str(similarity) + "s"
-        file_name += "_" + str(local_updates) + "K"
-        file_name += "_" + str(sample_ratio) + "sr"
-        file_name += "_" + str(user_ratio) + "ur"
-        if dp != "None":
-            file_name += "_" + str(sigma_gaussian) + dp
-        if noise:
-            file_name += '_noisy'
-        file_name += ".txt"
+    metrics = {
+            "global_accuracy": glob_acc_data,
+            "train_accuracy": train_acc_data,
+            "train_loss": train_loss_data,
+            "test_loss": test_loss_data,
+            "train_discrepancy": train_diss_data
+        }
 
-        dir_path = os.path.dirname(file_name)
-        if not os.path.exists(dir_path):
-            os.makedirs(dir_path)
+    if validation_set: 
+        setting = f'{model_name}_{num_glob_iters}T_{local_updates}K_{sample_ratio}sr_{sigma_gaussian}{dp}_{nb_users}nbusers_{nb_samples}nbsamples'
+        folder_path = os.path.join("./final_tuning_results",  algorithm, dataset, setting, f'{similarity}', f'{user_ratio}' + 'ur', f"{local_learning_rate}lr")
+        plots_dir = os.path.join(folder_path, 'plots')
+        os.makedirs(plots_dir, exist_ok=True)  # ensure folder exists
+
+        # Loop and plot
+        for name, data in metrics.items():
+            rounds = np.arange(len(data))
+
+            plt.figure(figsize=(8,5))
+            plt.plot(rounds, data, marker='o', linestyle='-', label=name.replace("_", " ").title())
+            plt.xlabel("Communication Rounds")
+            plt.ylabel("Value")
+            plt.title(f"{name.replace('_',' ').title()} over Rounds")
+            plt.grid(True)
+            plt.legend()
+
+            # Save each plot with its metric name
+            file_path = os.path.join(plots_dir, f"{name}_{k_fold}.png")
+            plt.savefig(file_path, dpi=300)
+            plt.close()
+        
+        values_dir = os.path.join(folder_path, 'values')
+        os.makedirs(values_dir, exist_ok=True)  # ensure folder exists
+        # Save values as .npy files
+        for name, data in metrics.items():
+            file_path = os.path.join(values_dir, f"{name}.npy")
+            np.save(file_path, data)
+
+        # Extract the maximum
+        max_accuracy = glob_acc_data.max()
+
+        # Write it to the summary file with the learning rate used 
+        setting = f'{model_name}_{num_glob_iters}T_{local_updates}K_{sample_ratio}sr_{sigma_gaussian}{dp}_{nb_users}nbusers_{nb_samples}nbsamples'
+        folder_path = os.path.join("./final_tuning_results",  algorithm, dataset, setting, f'{similarity}', f'{user_ratio}' + 'ur')
+        file_name = os.path.join(folder_path, 'summary_final.txt')
         f = open(file_name, "a+")
         f.write(
-            'Hyperparameter : {} - Test Accuracy at round {}/{} : {}\n'.format(local_learning_rate, k_fold + 1, nb_fold,
-                                                                               mean_test_accuracy))
+            'Hyperparameter : {} - Validation Accuracy at round {}\n'.format(local_learning_rate, max_accuracy))
         f.close()
-    else:
-        # store average value to h5 file
-        file_name = "./results/" + model_name + "/" + dataset + "_" + number + '_' + algorithm
-        file_name += "_" + str(similarity) + "s"
-        file_name += "_" + str(local_updates) + "K"
-        file_name += "_" + str(sample_ratio) + "sr"
-        file_name += "_" + str(user_ratio) + "ur"
-        if dp != "None":
-            file_name += "_" + str(sigma_gaussian) + dp
-        if noise:
-            file_name += '_noisy'
-        file_name += "_avg.h5"
 
-        if len(glob_acc) != 0 & len(train_acc) & len(train_loss) & len(test_loss):
-            with h5py.File(file_name, 'w') as hf:
-                hf.create_dataset('rs_glob_acc', data=glob_acc_data)
-                hf.create_dataset('rs_train_acc', data=train_acc_data)
-                hf.create_dataset('rs_train_loss', data=train_loss_data)
-                hf.create_dataset('rs_test_loss', data=test_loss_data)
-                hf.create_dataset('rs_train_diss', data=train_diss_data)
-                hf.close()
-        return 0
+
+    else:
+        if glob_acc_data.all() != 0:
+            if cross_validation:
+                metrics = {
+                    "global_accuracy": glob_acc_data,
+                    "train_accuracy": train_acc_data,
+                    "train_loss": train_loss_data,
+                    "test_loss": test_loss_data,
+                    "train_discrepancy": train_diss_data
+                }
+                # Save folder
+                setting = f'{model_name}_{num_glob_iters}T_{local_updates}K_{sample_ratio}sr_{sigma_gaussian}{dp}_{nb_users}nbusers_{nb_samples}nbsamples'
+                folder_path = os.path.join("./final_tuning_results",  algorithm, dataset, setting, f'{similarity}', f'{user_ratio}' + 'ur', f"{local_learning_rate}lr", f"{k_fold}-fold")
+                plots_dir = os.path.join(folder_path, 'plots')
+
+                os.makedirs(plots_dir, exist_ok=True)  # ensure folder exists
+
+                
+                # Loop and plot
+                for name, data in metrics.items():
+                    rounds = np.arange(len(data))
+
+                    plt.figure(figsize=(8,5))
+                    plt.plot(rounds, data, marker='o', linestyle='-', label=name.replace("_", " ").title())
+                    plt.xlabel("Communication Rounds")
+                    plt.ylabel("Value")
+                    plt.title(f"{name.replace('_',' ').title()} over Rounds")
+                    plt.grid(True)
+                    plt.legend()
+
+                    # Save each plot with its metric name
+                    file_path = os.path.join(plots_dir, f"{name}_{k_fold}.png")
+                    plt.savefig(file_path, dpi=300)
+                    plt.close()
+                
+                values_dir = os.path.join(folder_path, 'values')
+                os.makedirs(values_dir, exist_ok=True)  # ensure folder exists
+                # Save values as .npy files
+                for name, data in metrics.items():
+                    file_path = os.path.join(values_dir, f"{name}_{k_fold}.npy")
+                    np.save(file_path, data)
+
+
+            max_accuracy = []
+            for i in range(times):
+                max_accuracy.append(glob_acc[i].max())
+            print("Std Max Accuracy:", np.std(max_accuracy))
+            mean_test_accuracy = np.mean(max_accuracy)
+            print("Mean Max Accuracy:", np.mean(mean_test_accuracy))
+
+            if cross_validation:
+                assert local_learning_rate is not None and k_fold is not None, "Error on cross validation parameter"
+                setting = f'{model_name}_{num_glob_iters}T_{local_updates}K_{sample_ratio}sr_{sigma_gaussian}{dp}_{nb_users}nbusers_{nb_samples}nbsamples'
+                folder_path = os.path.join("./final_tuning_results",  algorithm, dataset, setting, f'{similarity}', f'{user_ratio}' + 'ur')
+                file_name = os.path.join(folder_path, 'summary_final.txt')
+                f = open(file_name, "a+")
+                f.write(
+                    'Hyperparameter : {} - Test Accuracy at round {}/{} : {} +/- {}\n'.format(local_learning_rate, k_fold + 1, nb_fold,
+                                                                                    mean_test_accuracy, np.std(max_accuracy)))
+                f.close()
+            else:
+                # store average value to h5 file
+                file_name = "./results/" + model_name + "/" + dataset + "_" + number + '_' + algorithm
+                file_name += "_" + str(similarity) + "s"
+                file_name += "_" + str(local_updates) + "K"
+                file_name += "_" + str(sample_ratio) + "sr"
+                file_name += "_" + str(user_ratio) + "ur"
+                if dp != "None":
+                    file_name += "_" + str(sigma_gaussian) + dp
+                if noise:
+                    file_name += '_noisy'
+                file_name += "_avg.h5"
+
+                if len(glob_acc) != 0 & len(train_acc) & len(train_loss) & len(test_loss):
+                    with h5py.File(file_name, 'w') as hf:
+                        hf.create_dataset('rs_glob_acc', data=glob_acc_data)
+                        hf.create_dataset('rs_train_acc', data=train_acc_data)
+                        hf.create_dataset('rs_train_loss', data=train_loss_data)
+                        hf.create_dataset('rs_test_loss', data=test_loss_data)
+                        hf.create_dataset('rs_train_diss', data=train_diss_data)
+                        hf.close()
+                return 0
 
 
 def get_all_norms(num_glob_iters, algorithm, dataset, times, similarity, noise, number, dp, sigma_gaussian,
@@ -848,20 +963,20 @@ def print_test_accuracy_last_rounds(dataset, algorithms, noises, similarity, num
                 print("Std accuracy (all runs)    : {:.2f}".format(np.std(res_glob) * 100.))
 
 
-if __name__ == "__main__":
-    # test of the last function
-    dataset = 'Logistic'
-    algorithms = ['SCAFFOLD']
-    noises = [False]
-    similarity = (5.0, 5.0)
-    number = str(0)
-    sigma_gaussian = 10.0
-    local_updates = 10
-    sample_ratio = 0.2
-    user_ratio = 0.05
-    model_name = 'mclr'
-    times = 3
-    ratio_iterations = 0.1
-    print_test_accuracy_last_rounds(dataset, algorithms, noises, similarity, number, sigma_gaussian, local_updates,
-                                    sample_ratio,
-                                    user_ratio, model_name, times, ratio_iterations)
+# if __name__ == "__main__":
+#     # test of the last function
+#     dataset = 'Logistic'
+#     algorithms = ['SCAFFOLD']
+#     noises = [False]
+#     similarity = (5.0, 5.0)
+#     number = str(0)
+#     sigma_gaussian = 10.0
+#     local_updates = 10
+#     sample_ratio = 0.2
+#     user_ratio = 0.05
+#     model_name = 'mclr'
+#     times = 3
+#     ratio_iterations = 0.1
+#     print_test_accuracy_last_rounds(dataset, algorithms, noises, similarity, number, sigma_gaussian, local_updates,
+#                                     sample_ratio,
+#                                     user_ratio, model_name, times, ratio_iterations)

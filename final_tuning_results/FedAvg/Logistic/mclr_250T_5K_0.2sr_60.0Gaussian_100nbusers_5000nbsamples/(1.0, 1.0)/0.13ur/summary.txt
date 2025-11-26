@@ -1,0 +1,8 @@
+Hyperparameter : 0.005 - Test Accuracy at round 1/5 : 0.11472083333333334 +/- 0.006436147376774055
+Hyperparameter : 0.005 - Test Accuracy at round 2/5 : 0.11547916666666667 +/- 0.006642307058210691
+Hyperparameter : 5.12 - Test Accuracy at round 1/5 : 0.22 +/- 0.0082029402756979
+Hyperparameter : 10.24 - Test Accuracy at round 1/5 : 0.20662499999999998 +/- 0.004648061872078154
+Hyperparameter : 5.12 - Test Accuracy at round 2/5 : 0.22119583333333334 +/- 0.007859504154560614
+Hyperparameter : 5.12 - Test Accuracy at round 3/5 : 0.22062916666666665 +/- 0.00881505183699386
+Hyperparameter : 5.12 - Test Accuracy at round 4/5 : 0.22006666666666666 +/- 0.007915651250669283
+Hyperparameter : 5.12 - Test Accuracy at round 5/5 : 0.22025416666666667 +/- 0.00840521498171754

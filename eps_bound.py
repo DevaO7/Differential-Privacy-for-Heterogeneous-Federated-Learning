@@ -136,7 +136,7 @@ def compute_epsilon(T, K, M, R, l, s, sigma_gaussian):
     sigma_gaussian_actual = sigma_gaussian * np.sqrt(l * M)
 
     # 1. Determine the integer alpha with the best DP bound (grid search between 2 and alpha_int_max)
-    alpha_int_max = 500
+    alpha_int_max = 100
     alpha_int_space = np.arange(2, alpha_int_max + 1)
     argmin_int = np.argmin([
         epsilon_dp_bound_for_int_alpha(alpha_int, delta, T, K, l, s, sigma_gaussian_actual)
@@ -168,22 +168,25 @@ table = []
 x = []
 y = []
 
-for l in np.arange(0, 1, 0.01):
-    eps = round(compute_epsilon(T=500, K=10, M=100, R=int(0.8*5000), l=l, s=0.2, sigma_gaussian=50), 4)
+# for sigma in np.arange(1, 1000, 10):
+# for T in np.arange(1, 1000, 5):
+
+for sigma in np.logspace(1, 10, 100):
+    eps = round(compute_epsilon(T=int(250), K=5, M=100, R=int(0.8*5000), l=0.2, s=0.2, sigma_gaussian=int(sigma)), 4)
     temp = {
-        "T": 500,
-        "K": 10,
+        "T": int(250),
+        "K": 5,
         "M": 100,
         "R": int(0.8 * 2500),
-        "l": l,
+        "l": 0.2,
         "s": 0.2,
-        "sigma_gaussian": 50,
-        "epsilon": eps
+        "sigma_gaussian": int(sigma),
+        "epsilon": float(eps)
     }
     table.append(temp) 
-    x.append(l)
+    x.append(int(sigma))
     y.append(eps)
-    print(f"l: {l}, Epsilon: {eps}")
+    print(f"sigma: {int(sigma)}, Epsilon: {eps}")
 
 # 1. Define the directory path you want to save results in
 results_dir = 'Differential-Privacy-for-Heterogeneous-Federated-Learning/results/'
@@ -192,15 +195,17 @@ results_dir = 'Differential-Privacy-for-Heterogeneous-Federated-Learning/results
 os.makedirs(results_dir, exist_ok=True)
 
 # 3. Now, save your files into that directory
-json_path = os.path.join(results_dir, 'eps_l_inc_alpha.json')
+json_path = os.path.join(results_dir, 'eps_T_alpha.json')
 with open(json_path, 'w') as f:
     json.dump(table, f, indent=4)
 
-image_path = os.path.join(results_dir, 'epsilon_dp_bound_vs_l_inc_alpha.png')
+image_path = os.path.join(results_dir, 'epsilon_dp_bound_vs_T_new_setting_large_T.png')
 plt.plot(x, y)
-plt.xlabel('l (User Sampling Ratio)')
+plt.xscale('log')
+plt.yscale('log')
+plt.xlabel('sigma')
 plt.ylabel('Epsilon (DP Bound)')
-plt.title('Epsilon DP Bound vs l')
+plt.title('Epsilon DP Bound vs T')
 plt.grid()
 plt.savefig(image_path)
 
@@ -211,3 +216,4 @@ print(f"\nResults saved successfully in '{results_dir}'")
 # for l in np.arange(0, 1, 0.01):
 # for K in range(1, 100):
 # for s in np.arange(0, 1, 0.01):
+# for sigma in np.arange(1, 1000, 10):

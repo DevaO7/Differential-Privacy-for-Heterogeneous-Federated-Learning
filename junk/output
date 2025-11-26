@@ -1,0 +1,297 @@
+
+Checking if there is privacy amplification for COMPOSED S-SUBSAMPLED GAUSSIAN MECHANISMS
+
+alpha:2, epsilon_rdp_bound_after_subsampling_gaussian:8.000000661959771e-13
+alpha:2, rdp_gaussian:4.999999999999999e-12
+
+alpha:3, epsilon_rdp_bound_after_subsampling_gaussian:0.007936674579444289
+alpha:3, rdp_gaussian:7.499999999999998e-12
+
+alpha:4, epsilon_rdp_bound_after_subsampling_gaussian:0.021679465394903164
+alpha:4, rdp_gaussian:9.999999999999998e-12
+
+alpha:5, epsilon_rdp_bound_after_subsampling_gaussian:0.040665729785011
+alpha:5, rdp_gaussian:1.2499999999999999e-11
+
+alpha:6, epsilon_rdp_bound_after_subsampling_gaussian:0.06324924108599507
+alpha:6, rdp_gaussian:1.4999999999999997e-11
+
+alpha:7, epsilon_rdp_bound_after_subsampling_gaussian:0.08709555145409181
+alpha:7, rdp_gaussian:1.7499999999999998e-11
+
+alpha:8, epsilon_rdp_bound_after_subsampling_gaussian:0.10999124655309356
+alpha:8, rdp_gaussian:1.9999999999999996e-11
+
+alpha:9, epsilon_rdp_bound_after_subsampling_gaussian:0.13045616981772118
+alpha:9, rdp_gaussian:2.2499999999999997e-11
+
+alpha:10, epsilon_rdp_bound_after_subsampling_gaussian:0.14784914776468594
+alpha:10, rdp_gaussian:2.4999999999999998e-11
+
+alpha:11, epsilon_rdp_bound_after_subsampling_gaussian:0.16213995685021554
+alpha:11, rdp_gaussian:2.7499999999999996e-11
+
+alpha:12, epsilon_rdp_bound_after_subsampling_gaussian:0.1736244100463159
+alpha:12, rdp_gaussian:2.9999999999999993e-11
+
+alpha:13, epsilon_rdp_bound_after_subsampling_gaussian:0.18271821248900713
+alpha:13, rdp_gaussian:3.25e-11
+
+alpha:14, epsilon_rdp_bound_after_subsampling_gaussian:0.18984317894403227
+alpha:14, rdp_gaussian:3.4999999999999995e-11
+
+alpha:15, epsilon_rdp_bound_after_subsampling_gaussian:0.19537707048094535
+alpha:15, rdp_gaussian:3.7499999999999993e-11
+
+alpha:16, epsilon_rdp_bound_after_subsampling_gaussian:0.19963827948134477
+alpha:16, rdp_gaussian:3.999999999999999e-11
+
+alpha:17, epsilon_rdp_bound_after_subsampling_gaussian:0.20288676909137915
+alpha:17, rdp_gaussian:4.2499999999999995e-11
+
+alpha:18, epsilon_rdp_bound_after_subsampling_gaussian:0.20533127903580423
+alpha:18, rdp_gaussian:4.4999999999999993e-11
+
+alpha:19, epsilon_rdp_bound_after_subsampling_gaussian:0.2071380392066509
+alpha:19, rdp_gaussian:4.749999999999999e-11
+
+alpha:20, epsilon_rdp_bound_after_subsampling_gaussian:0.2084389828526137
+alpha:20, rdp_gaussian:4.9999999999999995e-11
+
+alpha:21, epsilon_rdp_bound_after_subsampling_gaussian:0.20933877233056597
+alpha:21, rdp_gaussian:5.249999999999999e-11
+
+alpha:22, epsilon_rdp_bound_after_subsampling_gaussian:0.20992053395397486
+alpha:22, rdp_gaussian:5.499999999999999e-11
+
+alpha:23, epsilon_rdp_bound_after_subsampling_gaussian:0.21025042674356406
+alpha:23, rdp_gaussian:5.749999999999999e-11
+
+alpha:24, epsilon_rdp_bound_after_subsampling_gaussian:0.21038123700586356
+alpha:24, rdp_gaussian:5.999999999999999e-11
+
+alpha:25, epsilon_rdp_bound_after_subsampling_gaussian:0.2103551902283606
+alpha:25, rdp_gaussian:6.249999999999999e-11
+
+alpha:26, epsilon_rdp_bound_after_subsampling_gaussian:0.21020614695320558
+alpha:26, rdp_gaussian:6.5e-11
+
+alpha:27, epsilon_rdp_bound_after_subsampling_gaussian:0.20996131893765924
+alpha:27, rdp_gaussian:6.749999999999999e-11
+
+alpha:28, epsilon_rdp_bound_after_subsampling_gaussian:0.2096426135536778
+alpha:28, rdp_gaussian:6.999999999999999e-11
+
+alpha:29, epsilon_rdp_bound_after_subsampling_gaussian:0.20926769045564494
+alpha:29, rdp_gaussian:7.25e-11
+
+alpha:30, epsilon_rdp_bound_after_subsampling_gaussian:0.2088507953362693
+alpha:30, rdp_gaussian:7.499999999999999e-11
+
+alpha:31, epsilon_rdp_bound_after_subsampling_gaussian:0.20840342056967537
+alpha:31, rdp_gaussian:7.749999999999999e-11
+
+alpha:32, epsilon_rdp_bound_after_subsampling_gaussian:0.20793483096351484
+alpha:32, rdp_gaussian:7.999999999999998e-11
+
+alpha:33, epsilon_rdp_bound_after_subsampling_gaussian:0.20745248398630473
+alpha:33, rdp_gaussian:8.249999999999999e-11
+
+alpha:34, epsilon_rdp_bound_after_subsampling_gaussian:0.20696236708532
+alpha:34, rdp_gaussian:8.499999999999999e-11
+
+alpha:35, epsilon_rdp_bound_after_subsampling_gaussian:0.20646926956758857
+alpha:35, rdp_gaussian:8.749999999999998e-11
+
+alpha:36, epsilon_rdp_bound_after_subsampling_gaussian:0.2059770025946087
+alpha:36, rdp_gaussian:8.999999999999999e-11
+
+alpha:37, epsilon_rdp_bound_after_subsampling_gaussian:0.20548857784399457
+alpha:37, rdp_gaussian:9.249999999999999e-11
+
+alpha:38, epsilon_rdp_bound_after_subsampling_gaussian:0.20500635309338872
+alpha:38, rdp_gaussian:9.499999999999998e-11
+
+alpha:39, epsilon_rdp_bound_after_subsampling_gaussian:0.2045321512142061
+alpha:39, rdp_gaussian:9.749999999999999e-11
+
+alpha:40, epsilon_rdp_bound_after_subsampling_gaussian:0.20406735769753445
+alpha:40, rdp_gaussian:9.999999999999999e-11
+
+alpha:41, epsilon_rdp_bound_after_subsampling_gaussian:0.2036130007755998
+alpha:41, rdp_gaussian:1.0249999999999998e-10
+
+alpha:42, epsilon_rdp_bound_after_subsampling_gaussian:0.20316981737750409
+alpha:42, rdp_gaussian:1.0499999999999999e-10
+
+alpha:43, epsilon_rdp_bound_after_subsampling_gaussian:0.2027383075126031
+alpha:43, rdp_gaussian:1.0749999999999998e-10
+
+alpha:44, epsilon_rdp_bound_after_subsampling_gaussian:0.20231877916772092
+alpha:44, rdp_gaussian:1.0999999999999998e-10
+
+alpha:45, epsilon_rdp_bound_after_subsampling_gaussian:0.20191138540391654
+alpha:45, rdp_gaussian:1.1249999999999999e-10
+
+alpha:46, epsilon_rdp_bound_after_subsampling_gaussian:0.20151615502078124
+alpha:46, rdp_gaussian:1.1499999999999998e-10
+
+alpha:47, epsilon_rdp_bound_after_subsampling_gaussian:0.20113301790308907
+alpha:47, rdp_gaussian:1.1749999999999998e-10
+
+alpha:48, epsilon_rdp_bound_after_subsampling_gaussian:0.20076182596177394
+alpha:48, rdp_gaussian:1.1999999999999997e-10
+
+alpha:49, epsilon_rdp_bound_after_subsampling_gaussian:0.20040237041819497
+alpha:49, rdp_gaussian:1.225e-10
+
+alpha:50, epsilon_rdp_bound_after_subsampling_gaussian:0.2000543960487352
+alpha:50, rdp_gaussian:1.2499999999999998e-10
+
+alpha:51, epsilon_rdp_bound_after_subsampling_gaussian:0.19971761289983817
+alpha:51, rdp_gaussian:1.2749999999999997e-10
+
+alpha:52, epsilon_rdp_bound_after_subsampling_gaussian:0.19939170589630983
+alpha:52, rdp_gaussian:1.3e-10
+
+alpha:53, epsilon_rdp_bound_after_subsampling_gaussian:0.19907634269430258
+alpha:53, rdp_gaussian:1.3249999999999998e-10
+
+alpha:54, epsilon_rdp_bound_after_subsampling_gaussian:0.19877118007167074
+alpha:54, rdp_gaussian:1.3499999999999997e-10
+
+alpha:55, epsilon_rdp_bound_after_subsampling_gaussian:0.19847586909997406
+alpha:55, rdp_gaussian:1.375e-10
+
+alpha:56, epsilon_rdp_bound_after_subsampling_gaussian:0.1981900593022814
+alpha:56, rdp_gaussian:1.3999999999999998e-10
+
+alpha:57, epsilon_rdp_bound_after_subsampling_gaussian:0.197913401967643
+alpha:57, rdp_gaussian:1.4249999999999997e-10
+
+alpha:58, epsilon_rdp_bound_after_subsampling_gaussian:0.19764555276534418
+alpha:58, rdp_gaussian:1.45e-10
+
+alpha:59, epsilon_rdp_bound_after_subsampling_gaussian:0.19738617377889855
+alpha:59, rdp_gaussian:1.4749999999999998e-10
+
+alpha:60, epsilon_rdp_bound_after_subsampling_gaussian:0.19713493506036497
+alpha:60, rdp_gaussian:1.4999999999999997e-10
+
+alpha:61, epsilon_rdp_bound_after_subsampling_gaussian:0.1968915157892877
+alpha:61, rdp_gaussian:1.5249999999999996e-10
+
+alpha:62, epsilon_rdp_bound_after_subsampling_gaussian:0.19665560510695912
+alpha:62, rdp_gaussian:1.5499999999999998e-10
+
+alpha:63, epsilon_rdp_bound_after_subsampling_gaussian:0.19642690268517823
+alpha:63, rdp_gaussian:1.5749999999999997e-10
+
+alpha:64, epsilon_rdp_bound_after_subsampling_gaussian:0.1962051190790519
+alpha:64, rdp_gaussian:1.5999999999999996e-10
+
+alpha:65, epsilon_rdp_bound_after_subsampling_gaussian:0.19598997590524675
+alpha:65, rdp_gaussian:1.6249999999999998e-10
+
+alpha:66, epsilon_rdp_bound_after_subsampling_gaussian:0.19578120588024026
+alpha:66, rdp_gaussian:1.6499999999999997e-10
+
+alpha:67, epsilon_rdp_bound_after_subsampling_gaussian:0.1955785527473427
+alpha:67, rdp_gaussian:1.6749999999999996e-10
+
+alpha:68, epsilon_rdp_bound_after_subsampling_gaussian:0.19538177111641722
+alpha:68, rdp_gaussian:1.6999999999999998e-10
+
+alpha:69, epsilon_rdp_bound_after_subsampling_gaussian:0.19519062623610722
+alpha:69, rdp_gaussian:1.7249999999999997e-10
+
+alpha:70, epsilon_rdp_bound_after_subsampling_gaussian:0.19500489371494664
+alpha:70, rdp_gaussian:1.7499999999999996e-10
+
+alpha:71, epsilon_rdp_bound_after_subsampling_gaussian:0.19482435920483465
+alpha:71, rdp_gaussian:1.7749999999999998e-10
+
+alpha:72, epsilon_rdp_bound_after_subsampling_gaussian:0.1946488180579018
+alpha:72, rdp_gaussian:1.7999999999999997e-10
+
+alpha:73, epsilon_rdp_bound_after_subsampling_gaussian:0.19447807496578945
+alpha:73, rdp_gaussian:1.8249999999999996e-10
+
+alpha:74, epsilon_rdp_bound_after_subsampling_gaussian:0.19431194358862325
+alpha:74, rdp_gaussian:1.8499999999999998e-10
+
+alpha:75, epsilon_rdp_bound_after_subsampling_gaussian:0.1941502461795519
+alpha:75, rdp_gaussian:1.8749999999999997e-10
+
+alpha:76, epsilon_rdp_bound_after_subsampling_gaussian:0.19399281320951917
+alpha:76, rdp_gaussian:1.8999999999999996e-10
+
+alpha:77, epsilon_rdp_bound_after_subsampling_gaussian:0.19383948299597262
+alpha:77, rdp_gaussian:1.9249999999999998e-10
+
+alpha:78, epsilon_rdp_bound_after_subsampling_gaussian:0.1936901013383574
+alpha:78, rdp_gaussian:1.9499999999999997e-10
+
+alpha:79, epsilon_rdp_bound_after_subsampling_gaussian:0.19354452116259313
+alpha:79, rdp_gaussian:1.9749999999999996e-10
+
+alpha:80, epsilon_rdp_bound_after_subsampling_gaussian:0.19340260217615848
+alpha:80, rdp_gaussian:1.9999999999999998e-10
+
+alpha:81, epsilon_rdp_bound_after_subsampling_gaussian:0.19326421053494708
+alpha:81, rdp_gaussian:2.0249999999999997e-10
+
+alpha:82, epsilon_rdp_bound_after_subsampling_gaussian:0.19312921852271875
+alpha:82, rdp_gaussian:2.0499999999999996e-10
+
+alpha:83, epsilon_rdp_bound_after_subsampling_gaussian:0.19299750424360307
+alpha:83, rdp_gaussian:2.0749999999999996e-10
+
+alpha:84, epsilon_rdp_bound_after_subsampling_gaussian:0.19286895132794163
+alpha:84, rdp_gaussian:2.0999999999999997e-10
+
+alpha:85, epsilon_rdp_bound_after_subsampling_gaussian:0.19274344865150073
+alpha:85, rdp_gaussian:2.1249999999999996e-10
+
+alpha:86, epsilon_rdp_bound_after_subsampling_gaussian:0.1926208900679756
+alpha:86, rdp_gaussian:2.1499999999999996e-10
+
+alpha:87, epsilon_rdp_bound_after_subsampling_gaussian:0.19250117415456283
+alpha:87, rdp_gaussian:2.1749999999999997e-10
+
+alpha:88, epsilon_rdp_bound_after_subsampling_gaussian:0.19238420397029268
+alpha:88, rdp_gaussian:2.1999999999999996e-10
+
+alpha:89, epsilon_rdp_bound_after_subsampling_gaussian:0.1922698868267552
+alpha:89, rdp_gaussian:2.2249999999999996e-10
+
+alpha:90, epsilon_rdp_bound_after_subsampling_gaussian:0.1921581340707843
+alpha:90, rdp_gaussian:2.2499999999999997e-10
+
+alpha:91, epsilon_rdp_bound_after_subsampling_gaussian:0.1920488608786442
+alpha:91, rdp_gaussian:2.2749999999999996e-10
+
+alpha:92, epsilon_rdp_bound_after_subsampling_gaussian:0.19194198606124432
+alpha:92, rdp_gaussian:2.2999999999999996e-10
+
+alpha:93, epsilon_rdp_bound_after_subsampling_gaussian:0.19183743187988392
+alpha:93, rdp_gaussian:2.3249999999999997e-10
+
+alpha:94, epsilon_rdp_bound_after_subsampling_gaussian:0.1917351238720313
+alpha:94, rdp_gaussian:2.3499999999999996e-10
+
+alpha:95, epsilon_rdp_bound_after_subsampling_gaussian:0.19163499068664308
+alpha:95, rdp_gaussian:2.3749999999999996e-10
+
+alpha:96, epsilon_rdp_bound_after_subsampling_gaussian:0.19153696392854377
+alpha:96, rdp_gaussian:2.3999999999999995e-10
+
+alpha:97, epsilon_rdp_bound_after_subsampling_gaussian:0.1914409780113803
+alpha:97, rdp_gaussian:2.4249999999999994e-10
+
+alpha:98, epsilon_rdp_bound_after_subsampling_gaussian:0.19134697001870543
+alpha:98, rdp_gaussian:2.45e-10
+
+alpha:99, epsilon_rdp_bound_after_subsampling_gaussian:0.19125487957273235
+alpha:99, rdp_gaussian:2.4749999999999997e-10
+

@@ -1,0 +1,2069 @@
+Hyperparameter :0.0005590169943749475
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 10
+Number of local updates        : 5
+Number of communication rounds : 250
+Dataset                        : Logistic
+Data Similarity                : (0.0, 0.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 10  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/site-packages/torch/nn/modules/module.py:1830: FutureWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  self._maybe_warn_non_full_backward_hook(args, result, grad_fn)
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11252
+Average Global Test Loss:  2.29943
+Average Global Training Accuracy:  0.11161
+Average Global F(x_t)-F(x*):  1.04657
+Average Global Training Loss:  2.29938
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07961
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01471
+-------------Round number:  1  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1125
+Average Global Test Loss:  2.29941
+Average Global Training Accuracy:  0.1118
+Average Global F(x_t)-F(x*):  1.04655
+Average Global Training Loss:  2.29936
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0796
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0147
+-------------Round number:  2  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11244
+Average Global Test Loss:  2.29939
+Average Global Training Accuracy:  0.11174
+Average Global F(x_t)-F(x*):  1.04654
+Average Global Training Loss:  2.29935
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07959
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  3  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11251
+Average Global Test Loss:  2.29939
+Average Global Training Accuracy:  0.11173
+Average Global F(x_t)-F(x*):  1.04653
+Average Global Training Loss:  2.29934
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07959
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  4  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11239
+Average Global Test Loss:  2.29939
+Average Global Training Accuracy:  0.1117
+Average Global F(x_t)-F(x*):  1.04653
+Average Global Training Loss:  2.29934
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07959
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  5  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11249
+Average Global Test Loss:  2.29938
+Average Global Training Accuracy:  0.11171
+Average Global F(x_t)-F(x*):  1.04653
+Average Global Training Loss:  2.29934
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07959
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  6  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11239
+Average Global Test Loss:  2.29939
+Average Global Training Accuracy:  0.11169
+Average Global F(x_t)-F(x*):  1.04653
+Average Global Training Loss:  2.29934
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07959
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  7  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11261
+Average Global Test Loss:  2.29938
+Average Global Training Accuracy:  0.1119
+Average Global F(x_t)-F(x*):  1.04652
+Average Global Training Loss:  2.29933
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07959
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  8  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11271
+Average Global Test Loss:  2.29937
+Average Global Training Accuracy:  0.11198
+Average Global F(x_t)-F(x*):  1.04651
+Average Global Training Loss:  2.29932
+Average Global Training Gradient Dissimilarity:  1.0649
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07958
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01469
+-------------Round number:  9  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1129
+Average Global Test Loss:  2.29935
+Average Global Training Accuracy:  0.11215
+Average Global F(x_t)-F(x*):  1.04649
+Average Global Training Loss:  2.2993
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07957
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01468
+-------------Round number:  10  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11294
+Average Global Test Loss:  2.29935
+Average Global Training Accuracy:  0.11226
+Average Global F(x_t)-F(x*):  1.04649
+Average Global Training Loss:  2.2993
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07957
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01468
+-------------Round number:  11  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11326
+Average Global Test Loss:  2.29934
+Average Global Training Accuracy:  0.11254
+Average Global F(x_t)-F(x*):  1.04648
+Average Global Training Loss:  2.29929
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07957
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01468
+-------------Round number:  12  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11325
+Average Global Test Loss:  2.29934
+Average Global Training Accuracy:  0.11252
+Average Global F(x_t)-F(x*):  1.04648
+Average Global Training Loss:  2.29929
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07957
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01468
+-------------Round number:  13  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11332
+Average Global Test Loss:  2.29932
+Average Global Training Accuracy:  0.11256
+Average Global F(x_t)-F(x*):  1.04646
+Average Global Training Loss:  2.29927
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07956
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01467
+-------------Round number:  14  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11356
+Average Global Test Loss:  2.2993
+Average Global Training Accuracy:  0.11268
+Average Global F(x_t)-F(x*):  1.04644
+Average Global Training Loss:  2.29925
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07955
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01466
+-------------Round number:  15  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11391
+Average Global Test Loss:  2.29928
+Average Global Training Accuracy:  0.11287
+Average Global F(x_t)-F(x*):  1.04641
+Average Global Training Loss:  2.29923
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07954
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01465
+-------------Round number:  16  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1136
+Average Global Test Loss:  2.29927
+Average Global Training Accuracy:  0.1127
+Average Global F(x_t)-F(x*):  1.04641
+Average Global Training Loss:  2.29922
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07954
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01465
+-------------Round number:  17  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1136
+Average Global Test Loss:  2.29926
+Average Global Training Accuracy:  0.11272
+Average Global F(x_t)-F(x*):  1.0464
+Average Global Training Loss:  2.29921
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07954
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01465
+-------------Round number:  18  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11361
+Average Global Test Loss:  2.29926
+Average Global Training Accuracy:  0.11275
+Average Global F(x_t)-F(x*):  1.0464
+Average Global Training Loss:  2.29921
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07954
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01465
+-------------Round number:  19  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11398
+Average Global Test Loss:  2.29924
+Average Global Training Accuracy:  0.11291
+Average Global F(x_t)-F(x*):  1.04638
+Average Global Training Loss:  2.2992
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07953
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01464
+-------------Round number:  20  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11402
+Average Global Test Loss:  2.29923
+Average Global Training Accuracy:  0.11308
+Average Global F(x_t)-F(x*):  1.04637
+Average Global Training Loss:  2.29918
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07953
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01464
+-------------Round number:  21  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11426
+Average Global Test Loss:  2.29922
+Average Global Training Accuracy:  0.11321
+Average Global F(x_t)-F(x*):  1.04636
+Average Global Training Loss:  2.29917
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07952
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01464
+-------------Round number:  22  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11431
+Average Global Test Loss:  2.29922
+Average Global Training Accuracy:  0.1133
+Average Global F(x_t)-F(x*):  1.04636
+Average Global Training Loss:  2.29917
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07952
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01464
+-------------Round number:  23  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11436
+Average Global Test Loss:  2.29921
+Average Global Training Accuracy:  0.11344
+Average Global F(x_t)-F(x*):  1.04635
+Average Global Training Loss:  2.29916
+Average Global Training Gradient Dissimilarity:  1.06489
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07952
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01463
+-------------Round number:  24  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11448
+Average Global Test Loss:  2.2992
+Average Global Training Accuracy:  0.1136
+Average Global F(x_t)-F(x*):  1.04634
+Average Global Training Loss:  2.29916
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07951
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01463
+-------------Round number:  25  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11449
+Average Global Test Loss:  2.29919
+Average Global Training Accuracy:  0.11365
+Average Global F(x_t)-F(x*):  1.04633
+Average Global Training Loss:  2.29914
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07951
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01463
+-------------Round number:  26  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11451
+Average Global Test Loss:  2.29919
+Average Global Training Accuracy:  0.11353
+Average Global F(x_t)-F(x*):  1.04633
+Average Global Training Loss:  2.29914
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07951
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01462
+-------------Round number:  27  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11454
+Average Global Test Loss:  2.29917
+Average Global Training Accuracy:  0.11356
+Average Global F(x_t)-F(x*):  1.04631
+Average Global Training Loss:  2.29912
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0795
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01462
+-------------Round number:  28  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11474
+Average Global Test Loss:  2.29915
+Average Global Training Accuracy:  0.11376
+Average Global F(x_t)-F(x*):  1.04629
+Average Global Training Loss:  2.2991
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07949
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01461
+-------------Round number:  29  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11478
+Average Global Test Loss:  2.29914
+Average Global Training Accuracy:  0.1138
+Average Global F(x_t)-F(x*):  1.04628
+Average Global Training Loss:  2.29909
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07949
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01461
+-------------Round number:  30  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11481
+Average Global Test Loss:  2.29914
+Average Global Training Accuracy:  0.11384
+Average Global F(x_t)-F(x*):  1.04627
+Average Global Training Loss:  2.29909
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07949
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01461
+-------------Round number:  31  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11496
+Average Global Test Loss:  2.29913
+Average Global Training Accuracy:  0.1139
+Average Global F(x_t)-F(x*):  1.04626
+Average Global Training Loss:  2.29908
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07948
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0146
+-------------Round number:  32  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11478
+Average Global Test Loss:  2.29914
+Average Global Training Accuracy:  0.11396
+Average Global F(x_t)-F(x*):  1.04628
+Average Global Training Loss:  2.29909
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07949
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01461
+-------------Round number:  33  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1149
+Average Global Test Loss:  2.29912
+Average Global Training Accuracy:  0.114
+Average Global F(x_t)-F(x*):  1.04626
+Average Global Training Loss:  2.29907
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07948
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0146
+-------------Round number:  34  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.115
+Average Global Test Loss:  2.29911
+Average Global Training Accuracy:  0.11408
+Average Global F(x_t)-F(x*):  1.04625
+Average Global Training Loss:  2.29906
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07948
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0146
+-------------Round number:  35  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11482
+Average Global Test Loss:  2.29912
+Average Global Training Accuracy:  0.11406
+Average Global F(x_t)-F(x*):  1.04626
+Average Global Training Loss:  2.29907
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07948
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0146
+-------------Round number:  36  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11494
+Average Global Test Loss:  2.29911
+Average Global Training Accuracy:  0.11405
+Average Global F(x_t)-F(x*):  1.04624
+Average Global Training Loss:  2.29906
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07947
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0146
+-------------Round number:  37  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.115
+Average Global Test Loss:  2.2991
+Average Global Training Accuracy:  0.11413
+Average Global F(x_t)-F(x*):  1.04624
+Average Global Training Loss:  2.29905
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07947
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0146
+-------------Round number:  38  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11511
+Average Global Test Loss:  2.2991
+Average Global Training Accuracy:  0.11423
+Average Global F(x_t)-F(x*):  1.04623
+Average Global Training Loss:  2.29904
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07947
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01459
+-------------Round number:  39  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11519
+Average Global Test Loss:  2.29908
+Average Global Training Accuracy:  0.11426
+Average Global F(x_t)-F(x*):  1.04622
+Average Global Training Loss:  2.29903
+Average Global Training Gradient Dissimilarity:  1.06488
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07946
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01459
+-------------Round number:  40  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11531
+Average Global Test Loss:  2.29906
+Average Global Training Accuracy:  0.11438
+Average Global F(x_t)-F(x*):  1.0462
+Average Global Training Loss:  2.29901
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07946
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01458
+-------------Round number:  41  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11536
+Average Global Test Loss:  2.29907
+Average Global Training Accuracy:  0.11443
+Average Global F(x_t)-F(x*):  1.0462
+Average Global Training Loss:  2.29902
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07946
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01458
+-------------Round number:  42  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11532
+Average Global Test Loss:  2.29906
+Average Global Training Accuracy:  0.11438
+Average Global F(x_t)-F(x*):  1.0462
+Average Global Training Loss:  2.29901
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07946
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01458
+-------------Round number:  43  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11554
+Average Global Test Loss:  2.29905
+Average Global Training Accuracy:  0.11448
+Average Global F(x_t)-F(x*):  1.04619
+Average Global Training Loss:  2.299
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07945
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01458
+-------------Round number:  44  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1156
+Average Global Test Loss:  2.29904
+Average Global Training Accuracy:  0.11458
+Average Global F(x_t)-F(x*):  1.04617
+Average Global Training Loss:  2.29898
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07945
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01458
+-------------Round number:  45  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11568
+Average Global Test Loss:  2.29903
+Average Global Training Accuracy:  0.11458
+Average Global F(x_t)-F(x*):  1.04616
+Average Global Training Loss:  2.29898
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07944
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01457
+-------------Round number:  46  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11565
+Average Global Test Loss:  2.29902
+Average Global Training Accuracy:  0.11464
+Average Global F(x_t)-F(x*):  1.04615
+Average Global Training Loss:  2.29897
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07944
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01457
+-------------Round number:  47  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11561
+Average Global Test Loss:  2.29901
+Average Global Training Accuracy:  0.11467
+Average Global F(x_t)-F(x*):  1.04615
+Average Global Training Loss:  2.29896
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07943
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01457
+-------------Round number:  48  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11578
+Average Global Test Loss:  2.299
+Average Global Training Accuracy:  0.11475
+Average Global F(x_t)-F(x*):  1.04614
+Average Global Training Loss:  2.29895
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07943
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01457
+-------------Round number:  49  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11576
+Average Global Test Loss:  2.29899
+Average Global Training Accuracy:  0.1148
+Average Global F(x_t)-F(x*):  1.04612
+Average Global Training Loss:  2.29893
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07943
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01456
+-------------Round number:  50  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11582
+Average Global Test Loss:  2.29898
+Average Global Training Accuracy:  0.11479
+Average Global F(x_t)-F(x*):  1.04612
+Average Global Training Loss:  2.29893
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07942
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01456
+-------------Round number:  51  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11586
+Average Global Test Loss:  2.29897
+Average Global Training Accuracy:  0.11486
+Average Global F(x_t)-F(x*):  1.0461
+Average Global Training Loss:  2.29891
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07942
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01455
+-------------Round number:  52  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11604
+Average Global Test Loss:  2.29896
+Average Global Training Accuracy:  0.11507
+Average Global F(x_t)-F(x*):  1.0461
+Average Global Training Loss:  2.29891
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07942
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01455
+-------------Round number:  53  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11626
+Average Global Test Loss:  2.29895
+Average Global Training Accuracy:  0.11525
+Average Global F(x_t)-F(x*):  1.04609
+Average Global Training Loss:  2.2989
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07941
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01455
+-------------Round number:  54  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11648
+Average Global Test Loss:  2.29894
+Average Global Training Accuracy:  0.11534
+Average Global F(x_t)-F(x*):  1.04608
+Average Global Training Loss:  2.29889
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07941
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01454
+-------------Round number:  55  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11649
+Average Global Test Loss:  2.29893
+Average Global Training Accuracy:  0.11532
+Average Global F(x_t)-F(x*):  1.04607
+Average Global Training Loss:  2.29888
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0794
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01454
+-------------Round number:  56  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11631
+Average Global Test Loss:  2.29893
+Average Global Training Accuracy:  0.11524
+Average Global F(x_t)-F(x*):  1.04607
+Average Global Training Loss:  2.29888
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0794
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01454
+-------------Round number:  57  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11645
+Average Global Test Loss:  2.29892
+Average Global Training Accuracy:  0.11539
+Average Global F(x_t)-F(x*):  1.04606
+Average Global Training Loss:  2.29887
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0794
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  58  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11646
+Average Global Test Loss:  2.29891
+Average Global Training Accuracy:  0.11534
+Average Global F(x_t)-F(x*):  1.04605
+Average Global Training Loss:  2.29886
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0794
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  59  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11658
+Average Global Test Loss:  2.29891
+Average Global Training Accuracy:  0.11537
+Average Global F(x_t)-F(x*):  1.04604
+Average Global Training Loss:  2.29886
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07939
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  60  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11641
+Average Global Test Loss:  2.29891
+Average Global Training Accuracy:  0.11537
+Average Global F(x_t)-F(x*):  1.04605
+Average Global Training Loss:  2.29886
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07939
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  61  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11631
+Average Global Test Loss:  2.29891
+Average Global Training Accuracy:  0.11529
+Average Global F(x_t)-F(x*):  1.04605
+Average Global Training Loss:  2.29886
+Average Global Training Gradient Dissimilarity:  1.06487
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0794
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  62  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11649
+Average Global Test Loss:  2.2989
+Average Global Training Accuracy:  0.11534
+Average Global F(x_t)-F(x*):  1.04603
+Average Global Training Loss:  2.29884
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07939
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  63  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11634
+Average Global Test Loss:  2.2989
+Average Global Training Accuracy:  0.11521
+Average Global F(x_t)-F(x*):  1.04604
+Average Global Training Loss:  2.29885
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07939
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01453
+-------------Round number:  64  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11628
+Average Global Test Loss:  2.29889
+Average Global Training Accuracy:  0.11519
+Average Global F(x_t)-F(x*):  1.04602
+Average Global Training Loss:  2.29884
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07939
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01452
+-------------Round number:  65  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11636
+Average Global Test Loss:  2.29888
+Average Global Training Accuracy:  0.1153
+Average Global F(x_t)-F(x*):  1.04602
+Average Global Training Loss:  2.29883
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07938
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01452
+-------------Round number:  66  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11665
+Average Global Test Loss:  2.29885
+Average Global Training Accuracy:  0.11551
+Average Global F(x_t)-F(x*):  1.04599
+Average Global Training Loss:  2.2988
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07937
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01451
+-------------Round number:  67  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11679
+Average Global Test Loss:  2.29885
+Average Global Training Accuracy:  0.1156
+Average Global F(x_t)-F(x*):  1.04599
+Average Global Training Loss:  2.2988
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07937
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01451
+-------------Round number:  68  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11688
+Average Global Test Loss:  2.29885
+Average Global Training Accuracy:  0.11569
+Average Global F(x_t)-F(x*):  1.04598
+Average Global Training Loss:  2.2988
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07937
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01451
+-------------Round number:  69  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11679
+Average Global Test Loss:  2.29883
+Average Global Training Accuracy:  0.11557
+Average Global F(x_t)-F(x*):  1.04597
+Average Global Training Loss:  2.29878
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07936
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0145
+-------------Round number:  70  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11679
+Average Global Test Loss:  2.29882
+Average Global Training Accuracy:  0.11565
+Average Global F(x_t)-F(x*):  1.04595
+Average Global Training Loss:  2.29877
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07936
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0145
+-------------Round number:  71  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11686
+Average Global Test Loss:  2.2988
+Average Global Training Accuracy:  0.11578
+Average Global F(x_t)-F(x*):  1.04594
+Average Global Training Loss:  2.29875
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07935
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01449
+-------------Round number:  72  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11674
+Average Global Test Loss:  2.2988
+Average Global Training Accuracy:  0.11568
+Average Global F(x_t)-F(x*):  1.04594
+Average Global Training Loss:  2.29875
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07935
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01449
+-------------Round number:  73  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11686
+Average Global Test Loss:  2.29877
+Average Global Training Accuracy:  0.11579
+Average Global F(x_t)-F(x*):  1.04591
+Average Global Training Loss:  2.29872
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07934
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01448
+-------------Round number:  74  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11704
+Average Global Test Loss:  2.29876
+Average Global Training Accuracy:  0.11596
+Average Global F(x_t)-F(x*):  1.0459
+Average Global Training Loss:  2.29871
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07934
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01448
+-------------Round number:  75  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1172
+Average Global Test Loss:  2.29875
+Average Global Training Accuracy:  0.11606
+Average Global F(x_t)-F(x*):  1.04589
+Average Global Training Loss:  2.2987
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07933
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01448
+-------------Round number:  76  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11712
+Average Global Test Loss:  2.29874
+Average Global Training Accuracy:  0.11608
+Average Global F(x_t)-F(x*):  1.04588
+Average Global Training Loss:  2.29869
+Average Global Training Gradient Dissimilarity:  1.06486
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07933
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01447
+-------------Round number:  77  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11732
+Average Global Test Loss:  2.29874
+Average Global Training Accuracy:  0.11623
+Average Global F(x_t)-F(x*):  1.04587
+Average Global Training Loss:  2.29868
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07932
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01447
+-------------Round number:  78  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11736
+Average Global Test Loss:  2.29873
+Average Global Training Accuracy:  0.11637
+Average Global F(x_t)-F(x*):  1.04586
+Average Global Training Loss:  2.29868
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07932
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01447
+-------------Round number:  79  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11731
+Average Global Test Loss:  2.29873
+Average Global Training Accuracy:  0.11625
+Average Global F(x_t)-F(x*):  1.04587
+Average Global Training Loss:  2.29868
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07932
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01447
+-------------Round number:  80  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11744
+Average Global Test Loss:  2.29872
+Average Global Training Accuracy:  0.11648
+Average Global F(x_t)-F(x*):  1.04585
+Average Global Training Loss:  2.29866
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07931
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01446
+-------------Round number:  81  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11758
+Average Global Test Loss:  2.29869
+Average Global Training Accuracy:  0.11652
+Average Global F(x_t)-F(x*):  1.04583
+Average Global Training Loss:  2.29864
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07931
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01445
+-------------Round number:  82  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11756
+Average Global Test Loss:  2.29868
+Average Global Training Accuracy:  0.11652
+Average Global F(x_t)-F(x*):  1.04582
+Average Global Training Loss:  2.29863
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0793
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01445
+-------------Round number:  83  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11774
+Average Global Test Loss:  2.29868
+Average Global Training Accuracy:  0.11663
+Average Global F(x_t)-F(x*):  1.04582
+Average Global Training Loss:  2.29863
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0793
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01445
+-------------Round number:  84  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11755
+Average Global Test Loss:  2.29866
+Average Global Training Accuracy:  0.11654
+Average Global F(x_t)-F(x*):  1.04579
+Average Global Training Loss:  2.29861
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07929
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01444
+-------------Round number:  85  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11761
+Average Global Test Loss:  2.29865
+Average Global Training Accuracy:  0.11658
+Average Global F(x_t)-F(x*):  1.04579
+Average Global Training Loss:  2.2986
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07929
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01444
+-------------Round number:  86  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11781
+Average Global Test Loss:  2.29864
+Average Global Training Accuracy:  0.11669
+Average Global F(x_t)-F(x*):  1.04578
+Average Global Training Loss:  2.29859
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07929
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01444
+-------------Round number:  87  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.118
+Average Global Test Loss:  2.29863
+Average Global Training Accuracy:  0.11688
+Average Global F(x_t)-F(x*):  1.04576
+Average Global Training Loss:  2.29857
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07928
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01443
+-------------Round number:  88  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11799
+Average Global Test Loss:  2.29861
+Average Global Training Accuracy:  0.11705
+Average Global F(x_t)-F(x*):  1.04574
+Average Global Training Loss:  2.29855
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07927
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01443
+-------------Round number:  89  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11795
+Average Global Test Loss:  2.29859
+Average Global Training Accuracy:  0.11703
+Average Global F(x_t)-F(x*):  1.04573
+Average Global Training Loss:  2.29854
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07926
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01442
+-------------Round number:  90  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11776
+Average Global Test Loss:  2.29859
+Average Global Training Accuracy:  0.11698
+Average Global F(x_t)-F(x*):  1.04573
+Average Global Training Loss:  2.29854
+Average Global Training Gradient Dissimilarity:  1.06485
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07926
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01442
+-------------Round number:  91  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11785
+Average Global Test Loss:  2.29857
+Average Global Training Accuracy:  0.11704
+Average Global F(x_t)-F(x*):  1.0457
+Average Global Training Loss:  2.29851
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07925
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01441
+-------------Round number:  92  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1178
+Average Global Test Loss:  2.29856
+Average Global Training Accuracy:  0.11698
+Average Global F(x_t)-F(x*):  1.04569
+Average Global Training Loss:  2.2985
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07925
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01441
+-------------Round number:  93  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1178
+Average Global Test Loss:  2.29854
+Average Global Training Accuracy:  0.11704
+Average Global F(x_t)-F(x*):  1.04567
+Average Global Training Loss:  2.29848
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07924
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0144
+-------------Round number:  94  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11794
+Average Global Test Loss:  2.29853
+Average Global Training Accuracy:  0.11715
+Average Global F(x_t)-F(x*):  1.04566
+Average Global Training Loss:  2.29847
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07924
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0144
+-------------Round number:  95  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11801
+Average Global Test Loss:  2.29853
+Average Global Training Accuracy:  0.11722
+Average Global F(x_t)-F(x*):  1.04566
+Average Global Training Loss:  2.29848
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07924
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0144
+-------------Round number:  96  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11812
+Average Global Test Loss:  2.29851
+Average Global Training Accuracy:  0.11732
+Average Global F(x_t)-F(x*):  1.04565
+Average Global Training Loss:  2.29846
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07923
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0144
+-------------Round number:  97  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11822
+Average Global Test Loss:  2.29851
+Average Global Training Accuracy:  0.1174
+Average Global F(x_t)-F(x*):  1.04565
+Average Global Training Loss:  2.29846
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07923
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01439
+-------------Round number:  98  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11856
+Average Global Test Loss:  2.2985
+Average Global Training Accuracy:  0.11772
+Average Global F(x_t)-F(x*):  1.04563
+Average Global Training Loss:  2.29844
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07923
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01439
+-------------Round number:  99  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11846
+Average Global Test Loss:  2.2985
+Average Global Training Accuracy:  0.11763
+Average Global F(x_t)-F(x*):  1.04563
+Average Global Training Loss:  2.29844
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07923
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01439
+-------------Round number:  100  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11858
+Average Global Test Loss:  2.29849
+Average Global Training Accuracy:  0.11775
+Average Global F(x_t)-F(x*):  1.04563
+Average Global Training Loss:  2.29844
+Average Global Training Gradient Dissimilarity:  1.06484
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07922
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01439
+-------------Round number:  101  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11879
+Average Global Test Loss:  2.29849
+Average Global Training Accuracy:  0.11787
+Average Global F(x_t)-F(x*):  1.04562
+Average Global Training Loss:  2.29843
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07922
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01439
+-------------Round number:  102  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11884
+Average Global Test Loss:  2.29847
+Average Global Training Accuracy:  0.11788
+Average Global F(x_t)-F(x*):  1.0456
+Average Global Training Loss:  2.29842
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07922
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01438
+-------------Round number:  103  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11884
+Average Global Test Loss:  2.29847
+Average Global Training Accuracy:  0.11789
+Average Global F(x_t)-F(x*):  1.04561
+Average Global Training Loss:  2.29842
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07922
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01438
+-------------Round number:  104  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11888
+Average Global Test Loss:  2.29846
+Average Global Training Accuracy:  0.11791
+Average Global F(x_t)-F(x*):  1.04559
+Average Global Training Loss:  2.2984
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07921
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01438
+-------------Round number:  105  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11886
+Average Global Test Loss:  2.29844
+Average Global Training Accuracy:  0.11797
+Average Global F(x_t)-F(x*):  1.04557
+Average Global Training Loss:  2.29838
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0792
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01437
+-------------Round number:  106  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11895
+Average Global Test Loss:  2.29844
+Average Global Training Accuracy:  0.11806
+Average Global F(x_t)-F(x*):  1.04557
+Average Global Training Loss:  2.29839
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0792
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01437
+-------------Round number:  107  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11895
+Average Global Test Loss:  2.29844
+Average Global Training Accuracy:  0.11809
+Average Global F(x_t)-F(x*):  1.04558
+Average Global Training Loss:  2.29839
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0792
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01437
+-------------Round number:  108  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11898
+Average Global Test Loss:  2.29843
+Average Global Training Accuracy:  0.11812
+Average Global F(x_t)-F(x*):  1.04557
+Average Global Training Loss:  2.29838
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0792
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01437
+-------------Round number:  109  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11912
+Average Global Test Loss:  2.29842
+Average Global Training Accuracy:  0.1182
+Average Global F(x_t)-F(x*):  1.04555
+Average Global Training Loss:  2.29836
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07919
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01437
+-------------Round number:  110  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11925
+Average Global Test Loss:  2.29841
+Average Global Training Accuracy:  0.11828
+Average Global F(x_t)-F(x*):  1.04554
+Average Global Training Loss:  2.29836
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07919
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01436
+-------------Round number:  111  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11935
+Average Global Test Loss:  2.29841
+Average Global Training Accuracy:  0.11833
+Average Global F(x_t)-F(x*):  1.04554
+Average Global Training Loss:  2.29835
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07919
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01436
+-------------Round number:  112  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11938
+Average Global Test Loss:  2.2984
+Average Global Training Accuracy:  0.11838
+Average Global F(x_t)-F(x*):  1.04553
+Average Global Training Loss:  2.29834
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07919
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01436
+-------------Round number:  113  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11919
+Average Global Test Loss:  2.2984
+Average Global Training Accuracy:  0.11823
+Average Global F(x_t)-F(x*):  1.04553
+Average Global Training Loss:  2.29834
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07918
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01436
+-------------Round number:  114  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1192
+Average Global Test Loss:  2.2984
+Average Global Training Accuracy:  0.11825
+Average Global F(x_t)-F(x*):  1.04553
+Average Global Training Loss:  2.29834
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07918
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01436
+-------------Round number:  115  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11921
+Average Global Test Loss:  2.29839
+Average Global Training Accuracy:  0.11824
+Average Global F(x_t)-F(x*):  1.04552
+Average Global Training Loss:  2.29833
+Average Global Training Gradient Dissimilarity:  1.06483
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07918
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01436
+-------------Round number:  116  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1193
+Average Global Test Loss:  2.29837
+Average Global Training Accuracy:  0.11833
+Average Global F(x_t)-F(x*):  1.0455
+Average Global Training Loss:  2.29831
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07917
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01435
+-------------Round number:  117  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11924
+Average Global Test Loss:  2.29837
+Average Global Training Accuracy:  0.11834
+Average Global F(x_t)-F(x*):  1.0455
+Average Global Training Loss:  2.29831
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07917
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01435
+-------------Round number:  118  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1191
+Average Global Test Loss:  2.29837
+Average Global Training Accuracy:  0.11823
+Average Global F(x_t)-F(x*):  1.0455
+Average Global Training Loss:  2.29831
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07917
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01435
+-------------Round number:  119  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1191
+Average Global Test Loss:  2.29838
+Average Global Training Accuracy:  0.11828
+Average Global F(x_t)-F(x*):  1.04551
+Average Global Training Loss:  2.29832
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07918
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01435
+-------------Round number:  120  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11911
+Average Global Test Loss:  2.29836
+Average Global Training Accuracy:  0.1183
+Average Global F(x_t)-F(x*):  1.0455
+Average Global Training Loss:  2.29831
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07917
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01435
+-------------Round number:  121  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11918
+Average Global Test Loss:  2.29836
+Average Global Training Accuracy:  0.11839
+Average Global F(x_t)-F(x*):  1.04549
+Average Global Training Loss:  2.2983
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07917
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01434
+-------------Round number:  122  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11939
+Average Global Test Loss:  2.29834
+Average Global Training Accuracy:  0.11847
+Average Global F(x_t)-F(x*):  1.04547
+Average Global Training Loss:  2.29829
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07916
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01434
+-------------Round number:  123  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11945
+Average Global Test Loss:  2.29833
+Average Global Training Accuracy:  0.11853
+Average Global F(x_t)-F(x*):  1.04546
+Average Global Training Loss:  2.29827
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07916
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01434
+-------------Round number:  124  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11949
+Average Global Test Loss:  2.29833
+Average Global Training Accuracy:  0.11856
+Average Global F(x_t)-F(x*):  1.04546
+Average Global Training Loss:  2.29828
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07916
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01434
+-------------Round number:  125  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11971
+Average Global Test Loss:  2.29833
+Average Global Training Accuracy:  0.11869
+Average Global F(x_t)-F(x*):  1.04546
+Average Global Training Loss:  2.29827
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07916
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01434
+-------------Round number:  126  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11976
+Average Global Test Loss:  2.29832
+Average Global Training Accuracy:  0.11876
+Average Global F(x_t)-F(x*):  1.04545
+Average Global Training Loss:  2.29826
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07915
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01433
+-------------Round number:  127  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.11981
+Average Global Test Loss:  2.29832
+Average Global Training Accuracy:  0.11882
+Average Global F(x_t)-F(x*):  1.04545
+Average Global Training Loss:  2.29826
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07915
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01433
+-------------Round number:  128  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1201
+Average Global Test Loss:  2.2983
+Average Global Training Accuracy:  0.11899
+Average Global F(x_t)-F(x*):  1.04543
+Average Global Training Loss:  2.29824
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07914
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01433
+-------------Round number:  129  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12015
+Average Global Test Loss:  2.2983
+Average Global Training Accuracy:  0.11899
+Average Global F(x_t)-F(x*):  1.04543
+Average Global Training Loss:  2.29824
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07914
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01433
+-------------Round number:  130  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12024
+Average Global Test Loss:  2.29828
+Average Global Training Accuracy:  0.11914
+Average Global F(x_t)-F(x*):  1.04541
+Average Global Training Loss:  2.29822
+Average Global Training Gradient Dissimilarity:  1.06482
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07914
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01432
+-------------Round number:  131  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12029
+Average Global Test Loss:  2.29828
+Average Global Training Accuracy:  0.1192
+Average Global F(x_t)-F(x*):  1.04541
+Average Global Training Loss:  2.29822
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07914
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01432
+-------------Round number:  132  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12022
+Average Global Test Loss:  2.29829
+Average Global Training Accuracy:  0.1191
+Average Global F(x_t)-F(x*):  1.04542
+Average Global Training Loss:  2.29823
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07914
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01433
+-------------Round number:  133  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12031
+Average Global Test Loss:  2.29828
+Average Global Training Accuracy:  0.11918
+Average Global F(x_t)-F(x*):  1.04541
+Average Global Training Loss:  2.29822
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07913
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01432
+-------------Round number:  134  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12024
+Average Global Test Loss:  2.29827
+Average Global Training Accuracy:  0.11913
+Average Global F(x_t)-F(x*):  1.04541
+Average Global Training Loss:  2.29822
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07913
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01432
+-------------Round number:  135  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12022
+Average Global Test Loss:  2.29827
+Average Global Training Accuracy:  0.11918
+Average Global F(x_t)-F(x*):  1.0454
+Average Global Training Loss:  2.29821
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07913
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01432
+-------------Round number:  136  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12031
+Average Global Test Loss:  2.29825
+Average Global Training Accuracy:  0.11918
+Average Global F(x_t)-F(x*):  1.04539
+Average Global Training Loss:  2.2982
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07913
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01431
+-------------Round number:  137  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12034
+Average Global Test Loss:  2.29824
+Average Global Training Accuracy:  0.11918
+Average Global F(x_t)-F(x*):  1.04537
+Average Global Training Loss:  2.29819
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07912
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01431
+-------------Round number:  138  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12049
+Average Global Test Loss:  2.29823
+Average Global Training Accuracy:  0.11929
+Average Global F(x_t)-F(x*):  1.04536
+Average Global Training Loss:  2.29818
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07912
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01431
+-------------Round number:  139  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12042
+Average Global Test Loss:  2.29823
+Average Global Training Accuracy:  0.11925
+Average Global F(x_t)-F(x*):  1.04536
+Average Global Training Loss:  2.29817
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07911
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0143
+-------------Round number:  140  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12036
+Average Global Test Loss:  2.29822
+Average Global Training Accuracy:  0.11922
+Average Global F(x_t)-F(x*):  1.04536
+Average Global Training Loss:  2.29817
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07911
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0143
+-------------Round number:  141  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1204
+Average Global Test Loss:  2.29821
+Average Global Training Accuracy:  0.11935
+Average Global F(x_t)-F(x*):  1.04534
+Average Global Training Loss:  2.29815
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07911
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0143
+-------------Round number:  142  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1204
+Average Global Test Loss:  2.2982
+Average Global Training Accuracy:  0.11939
+Average Global F(x_t)-F(x*):  1.04533
+Average Global Training Loss:  2.29815
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0791
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0143
+-------------Round number:  143  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12044
+Average Global Test Loss:  2.29819
+Average Global Training Accuracy:  0.11942
+Average Global F(x_t)-F(x*):  1.04532
+Average Global Training Loss:  2.29813
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0791
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  144  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12044
+Average Global Test Loss:  2.29819
+Average Global Training Accuracy:  0.11944
+Average Global F(x_t)-F(x*):  1.04532
+Average Global Training Loss:  2.29813
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0791
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  145  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1206
+Average Global Test Loss:  2.29819
+Average Global Training Accuracy:  0.11961
+Average Global F(x_t)-F(x*):  1.04532
+Average Global Training Loss:  2.29813
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0791
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  146  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12065
+Average Global Test Loss:  2.29818
+Average Global Training Accuracy:  0.11967
+Average Global F(x_t)-F(x*):  1.04531
+Average Global Training Loss:  2.29812
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07909
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  147  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12061
+Average Global Test Loss:  2.29817
+Average Global Training Accuracy:  0.11972
+Average Global F(x_t)-F(x*):  1.0453
+Average Global Training Loss:  2.29812
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07909
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  148  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12059
+Average Global Test Loss:  2.29818
+Average Global Training Accuracy:  0.1196
+Average Global F(x_t)-F(x*):  1.04531
+Average Global Training Loss:  2.29813
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0791
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  149  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12055
+Average Global Test Loss:  2.29818
+Average Global Training Accuracy:  0.11962
+Average Global F(x_t)-F(x*):  1.04532
+Average Global Training Loss:  2.29813
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.0791
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  150  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1206
+Average Global Test Loss:  2.29818
+Average Global Training Accuracy:  0.11957
+Average Global F(x_t)-F(x*):  1.04531
+Average Global Training Loss:  2.29812
+Average Global Training Gradient Dissimilarity:  1.06481
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07909
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01429
+-------------Round number:  151  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12076
+Average Global Test Loss:  2.29816
+Average Global Training Accuracy:  0.11977
+Average Global F(x_t)-F(x*):  1.04529
+Average Global Training Loss:  2.2981
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07909
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  152  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12066
+Average Global Test Loss:  2.29815
+Average Global Training Accuracy:  0.1197
+Average Global F(x_t)-F(x*):  1.04528
+Average Global Training Loss:  2.29809
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07908
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  153  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12081
+Average Global Test Loss:  2.29814
+Average Global Training Accuracy:  0.11963
+Average Global F(x_t)-F(x*):  1.04528
+Average Global Training Loss:  2.29809
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07908
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  154  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12075
+Average Global Test Loss:  2.29814
+Average Global Training Accuracy:  0.11964
+Average Global F(x_t)-F(x*):  1.04527
+Average Global Training Loss:  2.29808
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07908
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  155  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12086
+Average Global Test Loss:  2.29814
+Average Global Training Accuracy:  0.11976
+Average Global F(x_t)-F(x*):  1.04527
+Average Global Training Loss:  2.29808
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07908
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  156  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12088
+Average Global Test Loss:  2.29814
+Average Global Training Accuracy:  0.11972
+Average Global F(x_t)-F(x*):  1.04527
+Average Global Training Loss:  2.29808
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07908
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  157  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12095
+Average Global Test Loss:  2.29813
+Average Global Training Accuracy:  0.11986
+Average Global F(x_t)-F(x*):  1.04526
+Average Global Training Loss:  2.29807
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07907
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01428
+-------------Round number:  158  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1209
+Average Global Test Loss:  2.29811
+Average Global Training Accuracy:  0.11982
+Average Global F(x_t)-F(x*):  1.04524
+Average Global Training Loss:  2.29805
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07907
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01427
+-------------Round number:  159  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12081
+Average Global Test Loss:  2.29811
+Average Global Training Accuracy:  0.1198
+Average Global F(x_t)-F(x*):  1.04524
+Average Global Training Loss:  2.29805
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07907
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01427
+-------------Round number:  160  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12088
+Average Global Test Loss:  2.2981
+Average Global Training Accuracy:  0.11986
+Average Global F(x_t)-F(x*):  1.04523
+Average Global Training Loss:  2.29804
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07906
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01426
+-------------Round number:  161  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12101
+Average Global Test Loss:  2.2981
+Average Global Training Accuracy:  0.11988
+Average Global F(x_t)-F(x*):  1.04523
+Average Global Training Loss:  2.29804
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07906
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01426
+-------------Round number:  162  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.121
+Average Global Test Loss:  2.29809
+Average Global Training Accuracy:  0.11989
+Average Global F(x_t)-F(x*):  1.04522
+Average Global Training Loss:  2.29803
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07906
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01426
+-------------Round number:  163  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12122
+Average Global Test Loss:  2.29807
+Average Global Training Accuracy:  0.11997
+Average Global F(x_t)-F(x*):  1.0452
+Average Global Training Loss:  2.29802
+Average Global Training Gradient Dissimilarity:  1.0648
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07905
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01426
+-------------Round number:  164  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12134
+Average Global Test Loss:  2.29806
+Average Global Training Accuracy:  0.12009
+Average Global F(x_t)-F(x*):  1.04519
+Average Global Training Loss:  2.298
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07905
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01425
+-------------Round number:  165  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12122
+Average Global Test Loss:  2.29804
+Average Global Training Accuracy:  0.12011
+Average Global F(x_t)-F(x*):  1.04518
+Average Global Training Loss:  2.29799
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07904
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01425
+-------------Round number:  166  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12134
+Average Global Test Loss:  2.29804
+Average Global Training Accuracy:  0.12018
+Average Global F(x_t)-F(x*):  1.04517
+Average Global Training Loss:  2.29798
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07904
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01424
+-------------Round number:  167  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12135
+Average Global Test Loss:  2.29804
+Average Global Training Accuracy:  0.12021
+Average Global F(x_t)-F(x*):  1.04517
+Average Global Training Loss:  2.29799
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07904
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01425
+-------------Round number:  168  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12126
+Average Global Test Loss:  2.29804
+Average Global Training Accuracy:  0.12021
+Average Global F(x_t)-F(x*):  1.04517
+Average Global Training Loss:  2.29799
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07904
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01425
+-------------Round number:  169  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12152
+Average Global Test Loss:  2.29803
+Average Global Training Accuracy:  0.12037
+Average Global F(x_t)-F(x*):  1.04516
+Average Global Training Loss:  2.29797
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07903
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01424
+-------------Round number:  170  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12155
+Average Global Test Loss:  2.29802
+Average Global Training Accuracy:  0.12037
+Average Global F(x_t)-F(x*):  1.04515
+Average Global Training Loss:  2.29796
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07903
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01424
+-------------Round number:  171  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12176
+Average Global Test Loss:  2.298
+Average Global Training Accuracy:  0.12048
+Average Global F(x_t)-F(x*):  1.04513
+Average Global Training Loss:  2.29795
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07902
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01424
+-------------Round number:  172  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12171
+Average Global Test Loss:  2.298
+Average Global Training Accuracy:  0.12049
+Average Global F(x_t)-F(x*):  1.04513
+Average Global Training Loss:  2.29795
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07902
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01424
+-------------Round number:  173  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12194
+Average Global Test Loss:  2.29799
+Average Global Training Accuracy:  0.12067
+Average Global F(x_t)-F(x*):  1.04512
+Average Global Training Loss:  2.29793
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07902
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01423
+-------------Round number:  174  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12199
+Average Global Test Loss:  2.29797
+Average Global Training Accuracy:  0.12076
+Average Global F(x_t)-F(x*):  1.0451
+Average Global Training Loss:  2.29791
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07901
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  175  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12195
+Average Global Test Loss:  2.29798
+Average Global Training Accuracy:  0.12072
+Average Global F(x_t)-F(x*):  1.04511
+Average Global Training Loss:  2.29792
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07901
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01423
+-------------Round number:  176  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1219
+Average Global Test Loss:  2.29797
+Average Global Training Accuracy:  0.12071
+Average Global F(x_t)-F(x*):  1.0451
+Average Global Training Loss:  2.29791
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07901
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  177  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12191
+Average Global Test Loss:  2.29797
+Average Global Training Accuracy:  0.12076
+Average Global F(x_t)-F(x*):  1.0451
+Average Global Training Loss:  2.29791
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07901
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  178  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12192
+Average Global Test Loss:  2.29795
+Average Global Training Accuracy:  0.12076
+Average Global F(x_t)-F(x*):  1.04508
+Average Global Training Loss:  2.29789
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.079
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  179  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12185
+Average Global Test Loss:  2.29796
+Average Global Training Accuracy:  0.12063
+Average Global F(x_t)-F(x*):  1.04509
+Average Global Training Loss:  2.29791
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07901
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  180  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12181
+Average Global Test Loss:  2.29796
+Average Global Training Accuracy:  0.1206
+Average Global F(x_t)-F(x*):  1.04509
+Average Global Training Loss:  2.2979
+Average Global Training Gradient Dissimilarity:  1.06479
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07901
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  181  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12188
+Average Global Test Loss:  2.29794
+Average Global Training Accuracy:  0.12065
+Average Global F(x_t)-F(x*):  1.04507
+Average Global Training Loss:  2.29788
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.079
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  182  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12182
+Average Global Test Loss:  2.29794
+Average Global Training Accuracy:  0.12057
+Average Global F(x_t)-F(x*):  1.04507
+Average Global Training Loss:  2.29788
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.079
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01422
+-------------Round number:  183  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12171
+Average Global Test Loss:  2.29794
+Average Global Training Accuracy:  0.12048
+Average Global F(x_t)-F(x*):  1.04507
+Average Global Training Loss:  2.29788
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.079
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01421
+-------------Round number:  184  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12186
+Average Global Test Loss:  2.29793
+Average Global Training Accuracy:  0.12058
+Average Global F(x_t)-F(x*):  1.04506
+Average Global Training Loss:  2.29787
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07899
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01421
+-------------Round number:  185  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12194
+Average Global Test Loss:  2.29792
+Average Global Training Accuracy:  0.12069
+Average Global F(x_t)-F(x*):  1.04505
+Average Global Training Loss:  2.29786
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07899
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01421
+-------------Round number:  186  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.122
+Average Global Test Loss:  2.29791
+Average Global Training Accuracy:  0.12075
+Average Global F(x_t)-F(x*):  1.04504
+Average Global Training Loss:  2.29785
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07899
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01421
+-------------Round number:  187  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1221
+Average Global Test Loss:  2.2979
+Average Global Training Accuracy:  0.12073
+Average Global F(x_t)-F(x*):  1.04504
+Average Global Training Loss:  2.29785
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07898
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0142
+-------------Round number:  188  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12205
+Average Global Test Loss:  2.2979
+Average Global Training Accuracy:  0.12071
+Average Global F(x_t)-F(x*):  1.04503
+Average Global Training Loss:  2.29785
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07898
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0142
+-------------Round number:  189  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12212
+Average Global Test Loss:  2.29789
+Average Global Training Accuracy:  0.12071
+Average Global F(x_t)-F(x*):  1.04502
+Average Global Training Loss:  2.29784
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07898
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0142
+-------------Round number:  190  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1221
+Average Global Test Loss:  2.29789
+Average Global Training Accuracy:  0.12074
+Average Global F(x_t)-F(x*):  1.04502
+Average Global Training Loss:  2.29783
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07898
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0142
+-------------Round number:  191  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12214
+Average Global Test Loss:  2.29789
+Average Global Training Accuracy:  0.12071
+Average Global F(x_t)-F(x*):  1.04502
+Average Global Training Loss:  2.29783
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07898
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0142
+-------------Round number:  192  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12212
+Average Global Test Loss:  2.29788
+Average Global Training Accuracy:  0.12069
+Average Global F(x_t)-F(x*):  1.04502
+Average Global Training Loss:  2.29783
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07898
+Average Global Training Gradient Dissimilarity (norm of mean):  0.0142
+-------------Round number:  193  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12212
+Average Global Test Loss:  2.29788
+Average Global Training Accuracy:  0.12064
+Average Global F(x_t)-F(x*):  1.04501
+Average Global Training Loss:  2.29782
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07897
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01419
+-------------Round number:  194  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12234
+Average Global Test Loss:  2.29787
+Average Global Training Accuracy:  0.12081
+Average Global F(x_t)-F(x*):  1.045
+Average Global Training Loss:  2.29781
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07897
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01419
+-------------Round number:  195  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12239
+Average Global Test Loss:  2.29786
+Average Global Training Accuracy:  0.12083
+Average Global F(x_t)-F(x*):  1.04499
+Average Global Training Loss:  2.29781
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07897
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01419
+-------------Round number:  196  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.1226
+Average Global Test Loss:  2.29786
+Average Global Training Accuracy:  0.12098
+Average Global F(x_t)-F(x*):  1.04499
+Average Global Training Loss:  2.2978
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07897
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01419
+-------------Round number:  197  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12258
+Average Global Test Loss:  2.29784
+Average Global Training Accuracy:  0.12099
+Average Global F(x_t)-F(x*):  1.04498
+Average Global Training Loss:  2.29779
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07896
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01418
+-------------Round number:  198  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12256
+Average Global Test Loss:  2.29786
+Average Global Training Accuracy:  0.12092
+Average Global F(x_t)-F(x*):  1.04499
+Average Global Training Loss:  2.2978
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07897
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01419
+-------------Round number:  199  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12266
+Average Global Test Loss:  2.29786
+Average Global Training Accuracy:  0.12103
+Average Global F(x_t)-F(x*):  1.04499
+Average Global Training Loss:  2.2978
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07897
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01419
+-------------Round number:  200  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12259
+Average Global Test Loss:  2.29784
+Average Global Training Accuracy:  0.12096
+Average Global F(x_t)-F(x*):  1.04497
+Average Global Training Loss:  2.29778
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07896
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01418
+-------------Round number:  201  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12288
+Average Global Test Loss:  2.29782
+Average Global Training Accuracy:  0.12131
+Average Global F(x_t)-F(x*):  1.04495
+Average Global Training Loss:  2.29776
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07895
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01417
+-------------Round number:  202  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12281
+Average Global Test Loss:  2.29781
+Average Global Training Accuracy:  0.12141
+Average Global F(x_t)-F(x*):  1.04494
+Average Global Training Loss:  2.29775
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07894
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01417
+-------------Round number:  203  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12298
+Average Global Test Loss:  2.29781
+Average Global Training Accuracy:  0.1214
+Average Global F(x_t)-F(x*):  1.04494
+Average Global Training Loss:  2.29775
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07894
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01417
+-------------Round number:  204  -------------
+Similarity: (0.0, 0.0)
+Average Global Test Accuracy:  0.12288
+Average Global Test Loss:  2.29779
+Average Global Training Accuracy:  0.12143
+Average Global F(x_t)-F(x*):  1.04492
+Average Global Training Loss:  2.29773
+Average Global Training Gradient Dissimilarity:  1.06478
+Average Global Training Gradient Dissimilarity (mean of norms):  1.07894
+Average Global Training Gradient Dissimilarity (norm of mean):  0.01416

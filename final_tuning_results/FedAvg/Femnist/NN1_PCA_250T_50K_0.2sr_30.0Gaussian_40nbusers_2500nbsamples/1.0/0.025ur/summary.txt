@@ -1,0 +1,6 @@
+Hyperparameter : 0.16 - Validation Accuracy at round 0.207875
+Hyperparameter : 0.08 - Validation Accuracy at round 0.1411875
+Hyperparameter : 0.32 - Validation Accuracy at round 0.253625
+Hyperparameter : 0.64 - Validation Accuracy at round 0.171375
+Hyperparameter : 0.04 - Validation Accuracy at round 0.0681875
+Hyperparameter : 1.28 - Validation Accuracy at round 0.0675625

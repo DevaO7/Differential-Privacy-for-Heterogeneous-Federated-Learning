@@ -9,3 +9,7 @@ __pycache__/
 /results
 
 /results_tuning
+
+/final_logs
+
+/models

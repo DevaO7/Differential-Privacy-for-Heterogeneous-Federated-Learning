@@ -35,7 +35,9 @@ class Optim:
 
         if model[1] == 'mclr':
             self.loss = nn.NLLLoss()
-            self.optimizer = LBFGS(self.model.parameters(), lr=self.learning_rate)
+            # self.optimizer = LBFGS(self.model.parameters(), lr=self.learning_rate)
+            self.optimizer = SGD(self.model.parameters(), lr=self.learning_rate)
+
         else:
             self.loss = nn.CrossEntropyLoss()
             self.optimizer = Adam(self.model.parameters())
@@ -55,6 +57,7 @@ class Optim:
 
         random.shuffle(self.train_dataset)
         random.shuffle(self.test_dataset)
+
 
         # TO CHANGE
         self.batch_size = 500

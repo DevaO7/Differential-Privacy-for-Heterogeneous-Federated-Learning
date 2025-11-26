@@ -58,6 +58,65 @@ def read_data(dataset, number, similarity, dim_pca=None):
 
     return users, groups, train_data, test_data
 
+def read_data_tuning(dataset, number, similarity, dim_pca):
+    """Parses data in given train directories to conduct cross validation
+
+    Assumes:
+    - the data in the input directories are .json files with
+        keys 'users' and 'user_data'
+    - the set of train set users is the same as the set of test set users
+
+    Returns:
+        users: list of user ids
+        groups: list of group ids; empty list if none found
+        train_data: dictionary of train data
+        test_data: dictionary of test data
+    """
+    train_data_dir = os.path.join('data', dataset, 'data', 'train')
+    users = []
+    groups = []
+    all_data = {}
+    train_data = {}
+    test_data = {}
+
+    train_files = os.listdir(train_data_dir)
+    if dim_pca is not None:
+        train_files = [f for f in train_files if
+                       f.endswith(number + '_' + similarity + '_' + 'pca' + str(dim_pca) + '.json')]
+    else:
+        train_files = [f for f in train_files if f.endswith(number + '_' + similarity + '.json')]
+    for f in train_files:
+        file_path = os.path.join(train_data_dir, f)
+        with open(file_path, 'r') as inf:
+            cdata = json.load(inf)
+        users.extend(cdata['users'])
+        if 'hierarchies' in cdata:
+            groups.extend(cdata['hierarchies'])
+        all_data.update(cdata['user_data'])
+
+    users = list(sorted(all_data.keys()))
+
+    i = 0
+    for index in range(len(users)):
+        rng = np.random.RandomState(0+i)
+        i += 1
+        train_len = len(all_data[users[index]]['x'])
+        indices = np.arange(train_len)
+        rng.shuffle(indices)
+        train_indices = indices[:round(0.8 * train_len)]
+        test_indices = indices[round(0.8 * train_len):]
+        id = users[index]
+        x_all = np.array(all_data[id]['x'])
+        y_all = np.array(all_data[id]['y'])
+
+        train_data[id] = {
+            'x': x_all[train_indices].tolist(),
+            'y': y_all[train_indices].tolist()}
+        test_data[id] = {
+            'x': x_all[test_indices].tolist(),
+            'y': y_all[test_indices].tolist()}
+
+    return users, groups, train_data, test_data
 
 def read_data_cross_validation(dataset, number, similarity, k_fold, nb_fold, dim_pca):
     assert k_fold in np.arange(nb_fold), "Index of cross validation not correct"
@@ -81,8 +140,6 @@ def read_data_cross_validation(dataset, number, similarity, k_fold, nb_fold, dim
     all_data = {}
     train_data = {}
     test_data = {}
-
-    print(dim_pca)
 
     train_files = os.listdir(train_data_dir)
     if dim_pca is not None:

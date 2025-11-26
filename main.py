@@ -31,7 +31,7 @@ def generate_data(dataset, nb_users, nb_samples, dim_input=40, dim_output=10, si
 def run_simulation(time, dataset, algo, model, similarity, alpha, beta, number, dim_input, dim_output, same_sample_size,
                    nb_users, user_ratio, nb_samples, sample_ratio, local_updates, weight_decay, local_learning_rate,
                    max_norm, dp, sigma_gaussian, normalise, standardize, times, optimum, num_glob_iters, generate,
-                   generate_pca, dim_pca, tuning, learning, plot):
+                   generate_pca, dim_pca, tuning, learning, plot, get_results):
     if dataset == "Femnist":
         nb_users = 40
         nb_samples = 2500
@@ -123,17 +123,25 @@ def run_simulation(time, dataset, algo, model, similarity, alpha, beta, number, 
     elif dataset == 'CIFAR_10':
         input_dict = cifar10_dict
 
-    algorithms = ["FedAvg", "SCAFFOLD"]
+    if algo == None:
+        algorithms = ["FedAvg", "SCAFFOLD"]
+    else:
+        algorithms = [algo]
     dps = [dp]
     noises = [False]
     similarities = [1.0, 0.1, 0.0] # for Femnist, Mnist, CIFAR data
     if dp == "None":
         local_learning_rate_list = []  # TO FILL for tuning (without dp)
     elif dp == "Gaussian":
-        local_learning_rate_list = [0.01, 0.02]  # TO FILL for tuning (with dp)
+        local_learning_rate_list = [0.01, 0.02, 0.035, 0.06, 0.10, 0.16, 0.25, 0.40, 0.63, 1.00]  # TO FILL for tuning (with dp)
     # for logistic data
-    alphas = [0.0, 1.0, 5.0]  # heterogeneity : between models
-    betas = [0.0, 1.0, 5.0]  # heterogeneity : between data records
+
+    if alpha == None or beta == None:
+        alphas = [0.0, 1.0, 5.0]  # heterogeneity : between models
+        betas = [0.0, 1.0, 5.0]  # heterogeneity : between data records
+    else:
+        alphas = [alpha]
+        betas = [beta]
     # to set iid synthetic data, choose alpha=-1.0 and beta=-1.0
 
     if dataset in ['Logistic']:
@@ -218,7 +226,7 @@ def run_simulation(time, dataset, algo, model, similarity, alpha, beta, number, 
                                 input_dict["local_updates"] = round(1 / input_dict["sample_ratio"])
                             simulate(**input_dict, algorithm=algorithm, similarity=similarity, noise=noise,
                                      times=times, dp=dp, sigma_gaussian=sigma_gaussian,
-                                     num_glob_iters=num_glob_iters, time=time)
+                                     num_glob_iters=num_glob_iters, time=time, get_results_only=get_results)
 
         if dataset in ['Logistic']:
             for similarity in similarities:
@@ -230,7 +238,7 @@ def run_simulation(time, dataset, algo, model, similarity, alpha, beta, number, 
                                 input_dict["local_updates"] = round(1 / input_dict["sample_ratio"])
                             simulate(**input_dict, algorithm=algorithm, noise=noise,
                                      times=times, dp=dp, sigma_gaussian=sigma_gaussian, alpha=alpha, beta=beta,
-                                     similarity=None, number=number, num_glob_iters=num_glob_iters, time=time)
+                                     similarity=None, number=number, num_glob_iters=num_glob_iters, time=time, get_results_only=get_results)
     elif plot:
 
         # Plots with same sigma_gaussian, same T, same K, same l, same s + various similarities
@@ -281,9 +289,9 @@ if __name__ == "__main__":
                         help="Chosen model. If using PCA on data, add '_PCA' at the end of the name.")
     parser.add_argument("--similarity", type=float, default=0.1,
                         help="Level of similarity between user data (for Femnist, Mnist, CIFAR_10 datasets)")
-    parser.add_argument("--alpha", type=float, default=0.0,
+    parser.add_argument("--alpha", type=float, default=1,
                         help="Level of heterogeneity between user model (for Logistic dataset), -1 for iid models")
-    parser.add_argument("--beta", type=float, default=0.0,
+    parser.add_argument("--beta", type=float, default=1,
                         help="Level of heterogeneity between user data (for Logistic dataset), -1 for iid data")
     parser.add_argument("--number", type=int, default=0,
                         help="Id of dataset (used to avoid overwriting if same similarity parameters are used)")
@@ -335,6 +343,7 @@ if __name__ == "__main__":
                         help="True to run learning (data needed, assuming tuning has been made)")
     parser.add_argument("--plot", type=int, default=0,
                         help="True to have plots (data needed, assuming learning has been made)")
+    parser.add_argument("--get_results", type=int, default=0,)
 
     args = parser.parse_args()
 
@@ -348,4 +357,4 @@ if __name__ == "__main__":
                    times=args.times, standardize=args.standardize,
                    optimum=args.optimum, num_glob_iters=args.num_glob_iters,
                    generate=args.generate, tuning=args.tuning, learning=args.learning, plot=args.plot,
-                   generate_pca=args.generate_pca, dim_pca=args.dim_pca)
+                   generate_pca=args.generate_pca, dim_pca=args.dim_pca, get_results=bool(args.get_results))

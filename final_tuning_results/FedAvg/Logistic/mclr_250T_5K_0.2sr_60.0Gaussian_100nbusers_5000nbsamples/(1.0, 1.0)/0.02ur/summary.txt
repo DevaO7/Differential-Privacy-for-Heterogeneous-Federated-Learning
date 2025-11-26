@@ -1,0 +1,16 @@
+Hyperparameter : 0.005 - Test Accuracy at round 1/5 : 0.12445 +/- 0.0026251785653551318
+Hyperparameter : 0.005 - Test Accuracy at round 2/5 : 0.1258875 +/- 0.0022822686082054383
+Hyperparameter : 0.005 - Test Accuracy at round 3/5 : 0.12482083333333334 +/- 0.0029290451610645345
+Hyperparameter : 0.005 - Test Accuracy at round 4/5 : 0.12455000000000001 +/- 0.002120018671301426
+Hyperparameter : 0.005 - Test Accuracy at round 5/5 : 0.12368333333333333 +/- 0.002814477699720192
+Hyperparameter : 0.005 - Test Accuracy at round 1/5 : 0.12445 +/- 0.0026251785653551318
+Hyperparameter : 5.12 - Test Accuracy at round 1/5 : 0.21223333333333336 +/- 0.003991949363684637
+Hyperparameter : 5.12 - Test Accuracy at round 2/5 : 0.21234166666666668 +/- 0.0041714597431701216
+Hyperparameter : 10.24 - Test Accuracy at round 1/5 : 0.19488333333333333 +/- 0.004608894631277893
+Hyperparameter : 5.12 - Test Accuracy at round 3/5 : 0.212 +/- 0.005420457007178147
+Hyperparameter : 5.12 - Test Accuracy at round 4/5 : 0.21070833333333336 +/- 0.00493767756361452
+Hyperparameter : 10.24 - Test Accuracy at round 2/5 : 0.19490416666666666 +/- 0.0049325062651309
+Hyperparameter : 5.12 - Test Accuracy at round 5/5 : 0.21214999999999998 +/- 0.005261010280038109
+Hyperparameter : 10.24 - Test Accuracy at round 3/5 : 0.19523749999999998 +/- 0.003735137213008371
+Hyperparameter : 10.24 - Test Accuracy at round 4/5 : 0.1938875 +/- 0.006334635282845152
+Hyperparameter : 10.24 - Test Accuracy at round 5/5 : 0.19594999999999999 +/- 0.004980252670966269

@@ -1,0 +1,14 @@
+Dataset: Logistic, Algorithm: FedAvg, Model: mclr, Similarity: (0.0, 0.0), Noise: False, DP: Gaussian, sigma_g: 60.0, K: 5, sr: 0.2, ur: 0.21
+Hyp: 0.005, Accuracy: 0.1453
+Hyp: 0.01, Accuracy: 0.1552
+Hyp: 0.02, Accuracy: 0.1700
+Hyp: 0.04, Accuracy: 0.1975
+Hyp: 0.08, Accuracy: 0.2181
+Hyp: 0.16, Accuracy: 0.2087
+Hyp: 0.32, Accuracy: 0.2095
+Hyp: 0.64, Accuracy: 0.2198
+Hyp: 1.28, Accuracy: 0.2246
+Hyp: 2.56, Accuracy: 0.2196
+Hyp: 5.12, Accuracy: 0.2047
+Hyp: 10.24, Accuracy: 0.1837
+Best Hyp: 1.28, Best Accuracy: 0.2246

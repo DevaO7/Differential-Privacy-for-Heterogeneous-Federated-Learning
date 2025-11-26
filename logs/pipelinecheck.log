@@ -1,0 +1,3044 @@
+Hyperparameter :0.001767766952966369
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/site-packages/torch/nn/modules/module.py:1830: FutureWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  self._maybe_warn_non_full_backward_hook(args, result, grad_fn)
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.003535533905932738
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.007071067811865476
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.014142135623730952
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.028284271247461905
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.05656854249492381
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.11313708498984762
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.22627416997969524
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.4525483399593905
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.905096679918781
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 1
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 1  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.00125
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 2
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/site-packages/torch/nn/modules/module.py:1830: FutureWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  self._maybe_warn_non_full_backward_hook(args, result, grad_fn)
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08765
+Hyperparameter :0.0025
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 2
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0886
+----------CROSS VALIDATION: 3/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08769
+Average Global Test Loss:  2.30302
+Average Global Training Accuracy:  0.08778
+Average Global F(x_t)-F(x*):  1.22939
+Average Global Training Loss:  2.30335
+Average Global Training Gradient Dissimilarity:  1.17777
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19833
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02056
+Std Max Accuracy: 1.3877787807814457e-17
+Mean Max Accuracy: 0.08768749999999999
+----------CROSS VALIDATION: 4/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08784
+Average Global Test Loss:  2.30343
+Average Global Training Accuracy:  0.08775
+Average Global F(x_t)-F(x*):  1.22725
+Average Global Training Loss:  2.30325
+Average Global Training Gradient Dissimilarity:  1.17573
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19636
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02063
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.0878375
+----------CROSS VALIDATION: 5/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08765
+Average Global Test Loss:  2.30357
+Average Global Training Accuracy:  0.08779
+Average Global F(x_t)-F(x*):  1.22774
+Average Global Training Loss:  2.30321
+Average Global Training Gradient Dissimilarity:  1.1766
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19715
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02055
+Using GPU
+---------------Running time:------------ 1
+Traceback (most recent call last):
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/hyperparameter.py", line 245, in <module>
+    
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/hyperparameter.py", line 162, in run_hyperparameter_tuning
+    print("Hyperparameter :{}".format(lr))
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/simulate.py", line 331, in simulate_cross_validation
+    server = FedAvg(dataset, algorithm, model, nb_users, nb_samples, user_ratio, sample_ratio, L,
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/servers/server_avg.py", line 47, in __init__
+    data = read_data_cross_validation(dataset, self.number, str(self.similarity), k_fold, nb_fold, dim_pca)
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/utils/model_utils.py", line 94, in read_data_cross_validation
+    cdata = json.load(inf)
+  File "/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+  File "/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+KeyboardInterrupt
+Hyperparameter :0.005
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 2
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/site-packages/torch/nn/modules/module.py:1830: FutureWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  self._maybe_warn_non_full_backward_hook(args, result, grad_fn)
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 2  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Traceback (most recent call last):
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/hyperparameter.py", line 246, in <module>
+    run_hyperparameter_tuning(
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/hyperparameter.py", line 163, in run_hyperparameter_tuning
+    simulate_cross_validation(**input_dict, algorithm=algorithm, noise=noise,
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/simulate.py", line 342, in simulate_cross_validation
+    server.train()
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/servers/server_avg.py", line 89, in train
+    user.train_dp(self.sigma_g, glob_iter, self.max_norm)
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/users/user_avg.py", line 107, in train_dp
+    max_norm = np.median([float(grad.data.norm(2)) for grad in p.grad1])
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/users/user_avg.py", line 107, in <listcomp>
+    max_norm = np.median([float(grad.data.norm(2)) for grad in p.grad1])
+KeyboardInterrupt
+Hyperparameter :0.005
+================================================================================
+Summary of training process:
+Algorithm: FedAvg
+Differential Privacy : Gaussian Mechanism with sigma_g=60.0
+Subset of users                : 3
+Number of local updates        : 1
+Number of communication rounds : 1
+Dataset                        : Logistic
+Data Similarity                : (1.0, 1.0)
+Local Model                    : mclr
+================================================================================
+----------CROSS VALIDATION: 1/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 3  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+/ephemeral/home2/dsivakumar/miniconda/envs/fjord/lib/python3.10/site-packages/torch/nn/modules/module.py:1830: FutureWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  self._maybe_warn_non_full_backward_hook(args, result, grad_fn)
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 1
+Number of users / total users: 3  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Using GPU
+---------------Running time:------------ 2
+Number of users / total users: 3  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.08705
+Average Global Test Loss:  2.3033
+Average Global Training Accuracy:  0.08794
+Average Global F(x_t)-F(x*):  1.22639
+Average Global Training Loss:  2.30328
+Average Global Training Gradient Dissimilarity:  1.17587
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19645
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02057
+Std Max Accuracy: 0.0
+Mean Max Accuracy: 0.08705
+----------CROSS VALIDATION: 2/5 
+Using GPU
+---------------Running time:------------ 0
+Number of users / total users: 3  /  100
+Finished creating FedAvg server.
+-------------Round number:  0  -------------
+Similarity: (1.0, 1.0)
+Average Global Test Accuracy:  0.0886
+Average Global Test Loss:  2.30309
+Average Global Training Accuracy:  0.08756
+Average Global F(x_t)-F(x*):  1.22744
+Average Global Training Loss:  2.30333
+Average Global Training Gradient Dissimilarity:  1.17767
+Average Global Training Gradient Dissimilarity (mean of norms):  1.19818
+Average Global Training Gradient Dissimilarity (norm of mean):  0.02051
+Traceback (most recent call last):
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/hyperparameter.py", line 246, in <module>
+    run_hyperparameter_tuning(
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/hyperparameter.py", line 163, in run_hyperparameter_tuning
+    simulate_cross_validation(**input_dict, algorithm=algorithm, noise=noise,
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/simulate.py", line 342, in simulate_cross_validation
+    server.train()
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/servers/server_avg.py", line 89, in train
+    user.train_dp(self.sigma_g, glob_iter, self.max_norm)
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/users/user_avg.py", line 110, in train_dp
+    [grad / max(1, float(grad.data.norm(2)) / max_norm) for grad in p.grad1])
+  File "/ephemeral/home2/dsivakumar/deva/Differential-Privacy-for-Heterogeneous-Federated-Learning/flearn/users/user_avg.py", line 110, in <listcomp>
+    [grad / max(1, float(grad.data.norm(2)) / max_norm) for grad in p.grad1])
+KeyboardInterrupt

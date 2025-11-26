@@ -12,7 +12,7 @@ from scipy import optimize
 class Server:
     def __init__(self, dataset, algorithm, model, nb_users, nb_samples, user_ratio, sample_ratio, L, max_norm,
                  num_glob_iters, local_updates, users_per_round, similarity, noise, times, dp, sigma_gaussian, number,
-                 model_name, use_cuda):
+                 model_name, use_cuda, local_learning_rate, k_fold=None, validation_set=False):
 
         model_path = os.path.join("models", dataset, model_name)
         self.model_name = model_name
@@ -25,7 +25,13 @@ class Server:
         self.max_norm = max_norm
         self.user_ratio = user_ratio
         self.sample_ratio = sample_ratio
-        self.global_learning_rate = 1.0
+        self.local_learning_rate = local_learning_rate
+        self.nb_users = nb_users
+        self.candidate = local_learning_rate
+
+        # CHANGE
+        # self.global_learning_rate = 1.0
+        self.global_learning_rate = np.sqrt(user_ratio*nb_users)
         self.total_train_samples = 0
         self.model = copy.deepcopy(model)
         if use_cuda:
@@ -53,6 +59,8 @@ class Server:
         self.communication_thresh = None
         self.param_norms = []
         self.control_norms = None
+        self.validation_set = validation_set
+        self.k_fold = k_fold
 
     def send_parameters(self):
         """Users setting their parameters from the server."""
@@ -75,14 +83,17 @@ class Server:
         return os.path.exists(
             os.path.join("models", self.dataset, self.model_name, "server_" + str(self.similarity) + ".pt"))
 
-    def select_users(self, round, users_per_round):
+    def select_users(self, round, users_per_round, validation_set=False):
         """Selecting the users at each round"""
         if users_per_round in [len(self.users), 0]:
             return self.users
 
         users_per_round = min(users_per_round, len(self.users))
         # fix the list of user consistent
-        np.random.seed(round * (self.times + 1))
+        if not validation_set:
+            np.random.seed(round * (self.times + 1))
+        else:
+            np.random.seed(round)
         return np.random.choice(self.users, users_per_round, replace=False)  # , p=pk)
 
     def select_transmitting_users(self):
@@ -95,28 +106,47 @@ class Server:
 
     def save_results(self):
         """ Save loss (train and test), accuracy (train and test), dissimilarity (train) to h5 file"""
-        model_path = os.path.join("./results", self.model_name)
-        if not os.path.exists(model_path):
-            os.makedirs(model_path)
+        if self.validation_set is False:
+            if self.k_fold == None:
+                model_path = os.path.join("./results", self.model_name)
+                if not os.path.exists(model_path):
+                    os.makedirs(model_path)
 
-        file_name = model_path + "/" + self.dataset + "_" + self.number + '_' + self.algorithm
-        file_name += "_" + str(self.similarity) + "s"
-        file_name += "_" + str(self.local_updates) + "K"
-        file_name += "_" + str(self.sample_ratio) + "sr"
-        file_name += "_" + str(self.user_ratio) + "ur"
-        if self.dp != "None":
-            file_name += "_" + str(self.sigma_g) + self.dp
-        if self.noise:
-            file_name += '_noisy'
-        file_name += "_" + str(self.times) + ".h5"
-        if len(self.rs_glob_acc) != 0 & len(self.rs_train_acc) & len(self.rs_train_loss) & len(self.rs_test_loss) & len(
-                self.rs_train_diss):
-            with h5py.File(file_name, 'w') as hf:
-                hf.create_dataset('rs_glob_acc', data=self.rs_glob_acc)
-                hf.create_dataset('rs_train_acc', data=self.rs_train_acc)
-                hf.create_dataset('rs_train_loss', data=self.rs_train_loss)
-                hf.create_dataset('rs_test_loss', data=self.rs_test_loss)
-                hf.create_dataset('rs_train_diss', data=self.rs_train_diss)
+                file_name = model_path + "/" + self.dataset + "_" + self.number + '_' + self.algorithm
+                file_name += "_" + str(self.similarity) + "s"
+                file_name += "_" + str(self.local_updates) + "K"
+                file_name += "_" + str(self.sample_ratio) + "sr"
+                file_name += "_" + str(self.user_ratio) + "ur"
+
+                if self.dp != "None":
+                    file_name += "_" + str(self.sigma_g) + self.dp
+                if self.noise:
+                    file_name += '_noisy'
+                file_name += "_" + str(self.times) + ".h5"
+            else:
+            # NEW:
+                setting = f'{self.model_name}_{self.T}T_{self.local_updates}K_{self.sample_ratio}sr_{self.sigma_g}{self.dp}_{self.nb_users}nbusers_{self.nb_samples}nbsamples'
+                folder_path = os.path.join("./final_tuning_results",  self.algorithm, self.dataset, setting, f'{self.similarity}', f'{self.user_ratio}' + 'ur', f"{self.candidate}lr", f"{self.k_fold}-fold")
+                if not os.path.exists(folder_path):
+                    os.makedirs(folder_path)
+                file_name = os.path.join(folder_path, f"results_{self.times}.h5")
+        else:
+            setting = f'{self.model_name}_{self.T}T_{self.local_updates}K_{self.sample_ratio}sr_{self.sigma_g}{self.dp}_{self.nb_users}nbusers_{self.nb_samples}nbsamples'
+            folder_path = os.path.join("./final_tuning_results",  self.algorithm, self.dataset, setting, f'{self.similarity}', f'{self.user_ratio}' + 'ur', f"{self.candidate}lr")
+            if not os.path.exists(folder_path):
+                os.makedirs(folder_path)
+            file_name = os.path.join(folder_path, f"results.h5")
+
+
+        if len(self.rs_glob_acc) != 0 and len(self.rs_train_acc) and len(self.rs_train_loss) and len(self.rs_test_loss) and len(
+                    self.rs_train_diss):
+                with h5py.File(file_name, 'w') as hf:
+                    hf.create_dataset('rs_glob_acc', data=self.rs_glob_acc)
+                    hf.create_dataset('rs_train_acc', data=self.rs_train_acc)
+                    hf.create_dataset('rs_train_loss', data=self.rs_train_loss)
+                    hf.create_dataset('rs_test_loss', data=self.rs_test_loss)
+                    hf.create_dataset('rs_train_diss', data=self.rs_train_diss)
+
 
     def save_norms(self):
         """ Save norms to h5 file"""
@@ -181,7 +211,7 @@ class Server:
 
     def evaluate(self):
         """Saves the metrics at the beginning of each communication round."""
-        stats_test = self.test_error_and_loss()
+        stats_test = self.test_error_and_loss() 
         stats_train = self.train_error_and_loss()
         dissimilarity = self.train_dissimilarity()
 

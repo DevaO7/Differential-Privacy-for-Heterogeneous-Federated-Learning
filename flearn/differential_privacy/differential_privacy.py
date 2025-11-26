@@ -9,9 +9,7 @@ def GaussianMechanism(grad_tensor, sigma_g, max_norm, batch_size, use_cuda):
     :param max_norm : clipping value
     :param batch_size : nb of data point in the considered batch"""
     std_gaussian = (2 * sigma_g * max_norm) / batch_size
-    gaussian_noise = torch.normal(0, std_gaussian, grad_tensor.shape)
-
-    if use_cuda:
-        gaussian_noise = gaussian_noise.cuda()
+    # gaussian_noise = torch.normal(0, std_gaussian, grad_tensor.shape)
+    gaussian_noise = torch.normal(0, std_gaussian, grad_tensor.shape, device=grad_tensor.device)
 
     return grad_tensor + gaussian_noise

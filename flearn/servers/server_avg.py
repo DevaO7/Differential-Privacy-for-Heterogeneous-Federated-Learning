@@ -3,7 +3,7 @@ import os
 import h5py
 from flearn.users.user_avg import UserAVG
 from flearn.servers.server_base import Server
-from utils.model_utils import read_data, read_user_data, read_data_cross_validation
+from utils.model_utils import read_data, read_user_data, read_data_cross_validation, read_data_tuning
 from scipy.stats import rayleigh
 import numpy as np
 
@@ -12,27 +12,38 @@ import numpy as np
 class FedAvg(Server):
     def __init__(self, dataset, algorithm, model, nb_users, nb_samples, user_ratio, sample_ratio, L,
                  local_learning_rate, max_norm, num_glob_iters, local_updates, users_per_round, similarity, noise,
-                 times, dp, sigma_gaussian, alpha, beta, number, dim_pca, use_cuda, k_fold=None, nb_fold=None):
+                 times, dp, sigma_gaussian, alpha, beta, number, dim_pca, use_cuda, k_fold=None, nb_fold=None, validation_set=False):
 
         if similarity is None:
             similarity = (alpha, beta)
+        
 
         if alpha < 0 and beta < 0:
             similarity = "iid"
 
+
         super().__init__(dataset, algorithm, model[0], nb_users, nb_samples, user_ratio, sample_ratio, L, max_norm,
                          num_glob_iters, local_updates, users_per_round, similarity, noise, times, dp, sigma_gaussian,
-                         number, model[1], use_cuda)
+                         number, model[1], use_cuda, local_learning_rate, k_fold, validation_set)
+        
         local_epochs = max(round(self.local_updates * sample_ratio),1)
 
         # definition of the local learning rate
-        self.local_learning_rate = local_learning_rate / (local_epochs * self.global_learning_rate)
+        
+        # CHANGE
+        # self.local_learning_rate = local_learning_rate / (local_epochs * self.global_learning_rate)
+        self.local_learning_rate = local_learning_rate / (local_updates * self.global_learning_rate)
+        self.validation_set = validation_set
+
+
 
         if model[1][-3:] != "PCA":
             dim_pca = None
 
         # Initialize data for all users
-        if k_fold is None:
+        if validation_set: 
+            data = read_data_tuning(dataset, self.number, str(self.similarity), dim_pca)
+        elif k_fold is None:
             data = read_data(dataset, self.number, str(self.similarity), dim_pca)
         else:
             # Cross Validation
@@ -42,7 +53,7 @@ class FedAvg(Server):
         for i in range(total_users):
             id, train, test = read_user_data(i, data, dataset)
             user = UserAVG(id, train, test, model, sample_ratio, self.local_learning_rate, L, local_updates,
-                           dp, times, use_cuda)
+                           dp, times, use_cuda, validation_set=self.validation_set)
             self.users.append(user)
             self.total_train_samples += user.train_samples
 
@@ -60,8 +71,6 @@ class FedAvg(Server):
 
             # Each user gets the global parameters
             self.send_parameters()
-
-            # Evaluate model at each iteration
             self.evaluate()
 
             # Users are selected
@@ -69,7 +78,7 @@ class FedAvg(Server):
                 self.selected_users = self.select_transmitting_users()
                 print(f"Transmitting {len(self.selected_users)} users")
             else:
-                self.selected_users = self.select_users(glob_iter, self.users_per_round)
+                self.selected_users = self.select_users(glob_iter, self.users_per_round, self.validation_set)
 
             # Local updates
             for user in self.selected_users:
@@ -83,6 +92,8 @@ class FedAvg(Server):
 
             self.aggregate_parameters()
             self.get_max_norm()
+
+            
 
             if self.noise:
                 self.apply_channel_effect()
